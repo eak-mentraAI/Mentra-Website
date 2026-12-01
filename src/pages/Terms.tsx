@@ -76,7 +76,7 @@ const sections: LegalSectionItem[] = [
     title: 'Governing Law',
     content: (
       <p className="text-gray-700">
-        These terms are governed by and construed in accordance with the laws of the State of Delaware, without regard to its conflict of laws principles. Any disputes arising out of or relating to these terms or your use of this website will be resolved through binding arbitration seated in Delaware. If any part of these terms is invalid, the rest remains enforceable.
+        These terms are governed by and construed in accordance with the laws of the State of Texas, without regard to its conflict of laws principles. Any disputes arising out of or relating to these terms or your use of this website will be resolved through binding arbitration administered by the American Arbitration Association under its Commercial Arbitration Rules, before a single arbitrator in Travis County, Texas. If any part of these terms is invalid, the rest remains enforceable.
       </p>
     ),
   },
@@ -110,7 +110,7 @@ export default function Terms() {
         {/* Hero Section */}
         <section className="container mx-auto max-w-3xl px-4 flex flex-col items-center justify-center gap-4 mb-16 relative">
           <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-2">Terms of Use</h1>
-          <p className="text-gray-600 mb-0 text-center">Last updated: June 10, 2026</p>
+          <p className="text-gray-600 mb-0 text-center">Last updated: November 30, 2026</p>
         </section>
         <section className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto mb-6 rounded-xl border border-mentra-blue/20 bg-mentra-blue/5 px-4 py-3 text-sm text-gray-600">
