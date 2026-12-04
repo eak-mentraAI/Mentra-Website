@@ -1,4 +1,4 @@
-import{j as e}from"./framer-motion-BiLba2ZS.js";import{i,A as n,U as l,u as m,P as x,H as g,N as d,a as p,O as u,W as w,X as y,F as b}from"./index-B4BHaiTX.js";import{S as f}from"./ScreenTabs-B6f4R3vx.js";import{u as j}from"./usePageTitle-BP2tYe-O.js";import{C as v}from"./circle-x-lhSr6u0K.js";/**
+import{j as e}from"./framer-motion-BiLba2ZS.js";import{i,A as n,U as l,u as m,P as x,H as g,N as d,a as p,O as u,W as w,X as y,F as b}from"./index-Cxr5wFCa.js";import{S as f}from"./ScreenTabs-BYXi9d2x.js";import{u as j}from"./usePageTitle-BP2tYe-O.js";import{C as v}from"./circle-x-M1EtGCz6.js";/**
  * @license lucide-react v0.462.0 - ISC
  *
  * This source code is licensed under the ISC license.

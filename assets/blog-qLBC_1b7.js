@@ -1,4 +1,4 @@
-import{i as s}from"./index-B4BHaiTX.js";/**
+import{i as s}from"./index-Cxr5wFCa.js";/**
  * @license lucide-react v0.462.0 - ISC
  *
  * This source code is licensed under the ISC license.
@@ -326,7 +326,7 @@ AI can suggest a next step. It shouldn't take one on its own, especially for a c
 
 **Ask the vendor:** Is consent required for every student? What happens when a student's age is unknown? Can parents withdraw it?
 
-**How Mentra answers:** Every student needs active consent, recorded by a parent or the school, before they use Sprig. If a student's age is unknown, Mentra treats them as under 13. Parents can withdraw consent at any time.
+**How Mentra answers:** Every student needs active consent before they use Sprig. The school gives it in Mentra and keeps each parent's consent itself. If a student's age is unknown, Mentra treats them as under 13. Parents can refuse or withdraw consent in Mentra at any time, and a refusal always wins.
 
 ### Privacy and data use
 
