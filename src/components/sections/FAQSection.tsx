@@ -11,7 +11,7 @@ const faqSections = [
     section: 'Getting Started',
     questions: [
       { question: "How do we begin using Mentra?", answer: "Schools start with a dedicated onboarding process — teacher training, curriculum integration, and a deployment plan that fits your calendar. It runs on any modern device with internet access, even on slower connections. Families join through an invite from their school once it's up and running." },
-      { question: "Which grades is Mentra for?", answer: "Mentra supports K–12, with safety settings tuned by age and parent consent before a child under 13 uses Sprig. We're starting with high school, where take-home work has changed the most, so that's where our pilots focus first." },
+      { question: "Which grades is Mentra for?", answer: "Mentra supports K–12, with safety settings tuned by age, and no student uses Sprig until their school has given consent. We're starting with high school, where take-home work has changed the most, so that's where our pilots focus first." },
       { question: "How long does implementation take, and how are teachers trained?", answer: "Pilot onboarding is designed to take 2–3 weeks, with live sessions, video tutorials and ongoing support for teachers. We're working closely with early partner schools right now — talk to us about a plan that fits your calendar." },
     ],
   },
@@ -31,7 +31,7 @@ const faqSections = [
   {
     section: 'Safety & Privacy',
     questions: [
-      { question: "How do you protect student data?", answer: "By how the system is built, not just by policy. Without a parent's consent, access is blocked by default. Each district's data is kept separate at the database level, every access is logged in a record that can't be edited, and automated checks stop any change that would break those rules before it ships. Data is never sold or used for ads." },
+      { question: "How do you protect student data?", answer: "By how the system is built, not just by policy. No student uses Mentra until their school has given consent, and a parent's refusal or withdrawal always blocks access. Each district's data is kept separate at the database level, every access is logged in a record that can't be edited, and automated checks stop any change that would break those rules before it ships. Data is never sold or used for ads." },
       { question: "What content filters are in place?", answer: "A multi-layer safety pipeline runs on every interaction: input validation, age-appropriate content filtering, output scanning for PII, and a feedback safety filter designed to stop the AI from handing over answers." },
       { question: "Can parents monitor their child's AI conversations?", answer: "Parents see the shape of their child's work and how it's trending, like how often Sprig is coaching and whether they're becoming more independent. They don't see the conversations themselves, which are the child's private learning space. For specific reasons, such as a safety concern, a parent can request an export of their child's AI conversations. Teachers have full visibility with override capability." },
       { question: "What happens if the AI provides incorrect information?", answer: "Districts have a one-click kill switch that disables all AI in under a second. It fails closed — AI stays off until explicitly re-enabled. Teachers can override any individual adaptation immediately." },
