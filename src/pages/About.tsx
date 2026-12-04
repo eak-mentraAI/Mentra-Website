@@ -26,7 +26,7 @@ const approach = [
   {
     title: 'Teachers stay in control',
     description:
-      'Teachers see how each student worked, with every turn labelled, and can review and override what Sprig suggests. Parents give consent before a child under 13 uses Sprig. School admins can switch AI off.',
+      'Teachers see how each student worked, with every turn labelled, and can review and override what Sprig suggests. The school gives consent, and a parent can refuse or withdraw it at any time. School admins can switch AI off.',
   },
   {
     title: 'Honest about what it knows',
@@ -39,7 +39,7 @@ const built = [
   'Socratic tutoring, coding and investigations with Sprig',
   'Learning signals captured as students work, not just their answers',
   'A teacher report that labels each turn and weighs help separately',
-  'Parent consent controls, with review, withdrawal and deletion',
+  'School consent in the app, with parents able to refuse, withdraw or request deletion',
   'LTI 1.3, OneRoster, and sign-in through Clever, ClassLink, Google and Microsoft',
 ];
 

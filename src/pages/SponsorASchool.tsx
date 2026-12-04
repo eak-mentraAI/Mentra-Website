@@ -100,7 +100,7 @@ const receiptLine = charityLive
 
 /* The reassurance counterpart to "Where your money goes." */
 const doesNotBuy = [
-  { label: 'Student data', text: 'We never sell, share, or hand over student information — not to you, not to anyone.' },
+  { label: 'Student data', text: 'We never sell student information, and sponsors never get access to it.' },
   { label: 'Advertising access', text: 'No ads and no marketing reach into the classroom come with a gift.' },
   { label: 'A say in school selection', text: 'You fund the mission; the program — not donors — determines which schools are eligible.' },
   { label: 'A commercial obligation', text: 'The sponsored school owes Mentra nothing after the funded year.' },
@@ -182,7 +182,7 @@ const unlocks = [
   {
     icon: ShieldCheck,
     title: 'Safe by architecture',
-    description: 'Designed around COPPA and FERPA, with parent-gated data and fail-closed consent, so funding never trades away safety.',
+    description: 'Designed around COPPA and FERPA, with school consent checked on every request and a parent’s refusal always honoured, so funding never trades away safety.',
   },
 ];
 

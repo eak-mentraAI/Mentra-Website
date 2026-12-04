@@ -4,7 +4,7 @@ import { HelpCircle, Power, ShieldCheck, UserCheck, Users } from 'lucide-react';
 // Plain-language restatements of claims made elsewhere on the site (Trust section, FAQ, About). No certifications:
 // add one here only when it's real and stated the same way everywhere else.
 const items = [
-  { icon: Users, label: 'Parent consent first' },
+  { icon: Users, label: 'Parents can always say no' },
   { icon: UserCheck, label: 'Teachers approve every recommendation' },
   { icon: Power, label: 'AI can be switched off' },
   { icon: HelpCircle, label: 'Says “not yet” when unsure' },

@@ -15,8 +15,8 @@ const thinkingFirst: Commitment = {
 };
 
 const parentsControl: Commitment = {
-  title: 'Parents hold the controls',
-  text: "Consent is listed purpose by purpose, and each toggle says what turning it off changes. Parents can revoke consent, request deletion, or, for specific reasons such as safety, request an export of their child's AI conversations.",
+  title: 'Parents can always say no',
+  text: "The school gives consent for Mentra and keeps each parent's consent itself. In Mentra, parents see what it may do for their child, purpose by purpose, and can refuse or withdraw at any time; a refusal always wins. Parents can also request deletion, or, for specific reasons such as safety, request an export of their child's AI conversations.",
 };
 
 const teachersInCharge: Commitment = {
@@ -92,8 +92,9 @@ const TrustSection = ({ className = 'bg-gray-50', showScreen = true }: TrustSect
             <div>
               <h3 className="text-2xl font-bold text-gray-900 mb-2">{parentsControl.title}</h3>
               <p className="text-base text-gray-700 leading-relaxed">
-                A child under 13 can use Sprig only with a parent&rsquo;s OK, which they can give, review or withdraw
-                at any time. Consent is listed purpose by purpose, and each toggle says what turning it off changes.
+                The school gives consent for Mentra and keeps each parent&rsquo;s consent itself. In Mentra, parents
+                see what it may do for their child, purpose by purpose, and can refuse or withdraw at any time; a
+                refusal always wins.
                 Parents can also request deletion or, for specific reasons such as safety, an export of their
                 child&rsquo;s AI conversations.
               </p>
