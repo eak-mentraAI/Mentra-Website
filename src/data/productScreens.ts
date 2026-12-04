@@ -6,7 +6,9 @@
 // Batch b gives the student, analytics, Independence Report, message and passport crops: every Sprig line is copied
 // verbatim from the 2026-10-14 showcase transcripts (app-screenshots-2026-10-29-b/transcripts). Batch c (2026-10-30)
 // gives the Brief, the investigation verdict and the Independence Report, and batch d the parent weekly-activity card:
-// live captures on the showcase accounts.
+// live captures on the showcase accounts. The parent Consent crop was replaced on 2026-12-04 with a local dev build of the
+// app (origin/main 76ee7c66e, VITE_SCHOOL_CONSENT_OF_RECORD=true) on stubbed fixture data for the same fictional child,
+// after the school-consent-of-record change (app SPEC-903); the Trust crop still matches the app under the flag.
 
 /**
  * What the interaction on a screen feeds into the learner model. Every line must trace to code in the
@@ -213,8 +215,8 @@ export const screens = {
     "Milestones on a child's Learner Passport, as the parent sees it: Reflection Beginner and Dream Planter reached, with Story Weaver at 4 of 10 journal entries and Goal Builder at 2 of 5 goals next.",
   ),
   parentConsent: screen(
-    'parent-consent', 1400, 720, 'Parent · Consent & Privacy',
-    "A parent's Consent & Privacy page. A note says the child can use Sprig only with the parent's OK, which they can give, review or withdraw at any time. Maya R, grade 6 and under 13, has active consent with History, Withdraw consent and Request Data Deletion buttons. Below, the parent can export the child's last 30 days of AI conversations, redacted for privacy, as JSON or for printing.",
+    'parent-consent', 1400, 700, 'Parent · Consent & Privacy',
+    "A parent's Consent & Privacy page. A note says the child's school gives consent for Mentra, including Sprig, and asks for and keeps the parent's consent itself; here the parent can see what Mentra may do for their child, and refuse or withdraw it at any time. Maya R, grade 6 and under 13, shows Active, expiring 8/14/2027, with History, Withdraw consent and Request Data Deletion buttons. Below, the parent can export the child's last 30 days of AI conversations, redacted for privacy, as JSON or for printing.",
   ),
   studentHome: screen(
     'student-home', 1400, 755, 'Student · Home',
