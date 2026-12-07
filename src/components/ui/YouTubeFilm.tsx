@@ -2,6 +2,46 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Play } from 'lucide-react';
 import type { Film } from '@/data/films';
 
+const PLAYER_ORIGIN = 'https://www.youtube-nocookie.com';
+
+/**
+ * The films have captions in the picture, and YouTube turns its own on over them (cc_load_policy=0 doesn't stop it).
+ * Ask the player to start with them off, by message so that no YouTube script runs on our page. It's asked once,
+ * when the player reports its captions are loaded, so the CC button stays the visitor's. Returns a cleanup function.
+ */
+const startWithCaptionsOff = (iframe: HTMLIFrameElement) => {
+  // '*' because the frame is still blank for the first few messages. They carry nothing private.
+  const send = (message: object) =>
+    iframe.contentWindow?.postMessage(JSON.stringify({ ...message, id: 1, channel: 'widget' }), '*');
+
+  // The player ignores messages until its script is running, so keep saying hello until it answers. Waiting for the
+  // frame's load event instead is too late on a slow connection: captions can show first.
+  const hello = window.setInterval(() => send({ event: 'listening' }), 100);
+
+  const stop = () => {
+    window.clearInterval(hello);
+    window.removeEventListener('message', onMessage);
+  };
+
+  const onMessage = (event: MessageEvent) => {
+    if (event.origin !== PLAYER_ORIGIN || event.source !== iframe.contentWindow) return;
+    window.clearInterval(hello);
+    let data;
+    try {
+      data = JSON.parse(event.data);
+    } catch {
+      return;
+    }
+    if (data?.event === 'apiInfoDelivery' && data.info?.namespaces?.includes('captions')) {
+      send({ event: 'command', func: 'setOption', args: ['captions', 'track', {}] });
+      stop();
+    }
+  };
+
+  window.addEventListener('message', onMessage);
+  return stop;
+};
+
 /**
  * Click-to-load YouTube film. Until the visitor presses play this is a local poster and a button, so nothing is
  * requested from YouTube (the cookie and privacy pages say so). Don't add a preconnect or an i.ytimg.com poster.
@@ -12,7 +52,10 @@ const YouTubeFilm = ({ film }: { film: Film }) => {
 
   // The button the visitor pressed is gone, so hand keyboard focus to the player that replaced it.
   useEffect(() => {
-    if (playing) iframeRef.current?.focus({ preventScroll: true });
+    const iframe = iframeRef.current;
+    if (!playing || !iframe) return;
+    iframe.focus({ preventScroll: true });
+    return startWithCaptionsOff(iframe);
   }, [playing]);
 
   return (
@@ -20,7 +63,7 @@ const YouTubeFilm = ({ film }: { film: Film }) => {
       {playing ? (
         <iframe
           ref={iframeRef}
-          src={`https://www.youtube-nocookie.com/embed/${film.youtubeId}?autoplay=1&rel=0&playsinline=1`}
+          src={`${PLAYER_ORIGIN}/embed/${film.youtubeId}?autoplay=1&rel=0&playsinline=1&enablejsapi=1&origin=${encodeURIComponent(window.location.origin)}`}
           title={film.title}
           allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
           referrerPolicy="strict-origin-when-cross-origin"
