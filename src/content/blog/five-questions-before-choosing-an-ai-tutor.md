@@ -59,9 +59,11 @@ AI can suggest a next step. It shouldn't take one on its own, especially for a c
 
 **How Mentra answers:** Mentra suggests a next step, and the teacher decides:
 
-- **Approve:** the teacher agrees and acts on it, for example by running a small group. Mentra records the decision and checks back on what changed. It doesn't act on the student by itself.
+- **Approve:** the teacher agrees and acts on it, for example by running a small group. Mentra records the decision and checks back on what changed. Approving doesn't send anything to the student.
 - **Modify:** the teacher adjusts the suggestion to fit what they know about the student.
 - **Dismiss:** the teacher sets it aside.
+
+These choices cover the teacher's own list. A student may already see a related suggestion of their own from Sprig, and that one doesn't wait for the teacher's decision.
 
 ![A recommendation for Jordan: Watch this trend, lower confidence, with what it's based on, when it may be wrong, and Approve, Modify, Dismiss and Track outcome buttons.](/images/product/teacher-recommendation-card.webp)
 

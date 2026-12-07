@@ -60,7 +60,7 @@ const sections: LegalSectionItem[] = [
           <li><strong>GitHub Pages (GitHub, Inc.):</strong> hosts the website</li>
           <li><strong>Formspree:</strong> receives and delivers "Schedule a call" form submissions</li>
           <li><strong>Google Fonts (Google LLC):</strong> supplies the website's fonts</li>
-          <li><strong>YouTube (Google LLC):</strong> plays the video on our About page, in privacy-enhanced mode</li>
+          <li><strong>YouTube (Google LLC):</strong> plays the demo films on our Home, Teachers and Platform pages, which contact YouTube only when you press play, and the video on our About page, all in privacy-enhanced mode</li>
         </ul>
         <p className="text-gray-700 mt-4 mb-4">We may also share information:</p>
         <ul className="list-disc list-inside text-gray-700 ml-4">
@@ -150,7 +150,7 @@ export default function Privacy() {
         {/* Hero Section */}
         <section className="container mx-auto max-w-3xl px-4 flex flex-col items-center justify-center gap-4 mb-16 relative">
           <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-2">Privacy Policy</h1>
-          <p className="text-gray-600 mb-0 text-center">Last updated: November 30, 2026</p>
+          <p className="text-gray-600 mb-0 text-center">Last updated: December 7, 2026</p>
         </section>
         <section className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto mb-6 rounded-xl border border-mentra-blue/20 bg-mentra-blue/5 px-4 py-3 text-sm text-gray-600">

@@ -194,9 +194,11 @@ export const screens = {
       goesTo: 'Every student in the class, across all their sessions on this investigation',
     },
   ),
+  // The card alone: the full-page crop carried the app's old "Nothing happens until you approve" header, which was
+  // wrong and has since been corrected in the app (RISK-1178).
   teacherRecommendation: screen(
-    'teacher-recommendation', 1400, 626, 'Teacher · Recommendations',
-    "A recommendation for Jordan marked lower confidence, explaining why it matters, what it's based on, what success looks like and when it may be wrong, with Approve, Modify, Dismiss and Track outcome buttons. The page notes that nothing happens until the teacher approves.",
+    'teacher-recommendation-card', 986, 466, 'Teacher · Recommendations',
+    "A recommendation for Jordan marked lower confidence, explaining why it matters, what it's based on, what success looks like and when it may be wrong, with Approve, Modify, Dismiss and Track outcome buttons.",
   ),
   parentOneQuestion: screen(
     'parent-one-question', 1400, 386, 'Parent · One question this week',

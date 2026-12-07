@@ -5,6 +5,7 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import PageTransition from '@/components/layout/PageTransition';
 import AnimateOnScroll from '@/components/ui/AnimateOnScroll';
+import FilmSection from '@/components/sections/FilmSection';
 import ScreenStory from '@/components/sections/ScreenStory';
 import { Button } from '@/components/ui/button';
 import TrustSection from '@/components/sections/TrustSection';
@@ -99,6 +100,8 @@ const AudiencePage = ({ audienceId }: { audienceId: Audience['id'] }) => {
               </div>
             </section>
           )}
+
+          {audience.film && <FilmSection film={audience.film} className="bg-white border-t border-gray-100" />}
 
           {/* Proof: real screens as one pinned scroll scene, the same motion as the homepage story */}
           <ScreenStory beats={audience.proof} label={`${audience.eyebrow}: real screens`} note={SHOWCASE_DISCLOSURE} />

@@ -21,7 +21,7 @@ const parentsControl: Commitment = {
 
 const teachersInCharge: Commitment = {
   title: 'Teachers stay in charge',
-  text: 'Mentra suggests and teachers decide. Recommendations wait for a teacher to approve, modify or dismiss them, and an administrator can switch all AI off.',
+  text: 'Teachers set how much Sprig helps on each assignment, and approve, modify or dismiss each suggestion on their own list. A student may already see a related suggestion of their own, which doesn’t wait for the teacher. An administrator can switch all AI off.',
 };
 
 const notYet: Commitment = {
