@@ -4,7 +4,7 @@ import AnimateOnScroll from '@/components/ui/AnimateOnScroll';
 
 // What teachers see and decide, then how help steps back over weeks (this absorbs the old How it works section).
 // Adults decide here, so the real screens carry the section. Crops come from the batch-c live captures
-// (teacher-independence.webp, teacher-recommendation.webp). The Independence Report rows are shown large, near 1:1, so
+// (teacher-independence.webp, teacher-recommendation-card.webp). The Independence Report rows are shown large, near 1:1, so
 // the labels can be read; the recommendation card supports it at a smaller size. Claims trace to app code:
 // independence_evidence.py (labels), help_intensity_rollup.py ("not enough data yet"), RecommendationCard.tsx
 // (confidence, "when this may be wrong", approve/modify/dismiss), and CoachingPolicy / scaffold_calibration.py (help
@@ -94,7 +94,7 @@ const TeacherEvidenceSection = () => (
               </a>
               <figcaption className="text-sm leading-relaxed text-gray-600">
                 <span className="font-semibold text-gray-900">A recommendation.</span> It says when it may be wrong.
-                Nothing happens until the teacher decides.
+                The teacher decides what to do with it.
               </figcaption>
             </figure>
           </AnimateOnScroll>

@@ -26,7 +26,7 @@ const approach = [
   {
     title: 'Teachers stay in control',
     description:
-      'Teachers see how each student worked, with every turn labelled, and can review and override what Sprig suggests. The school gives consent, and a parent can refuse or withdraw it at any time. School admins can switch AI off.',
+      'Teachers see how each student worked, with every turn labelled, and decide what to do with each suggestion on their own list. The school gives consent, and a parent can refuse or withdraw it at any time. School admins can switch AI off.',
   },
   {
     title: 'Honest about what it knows',

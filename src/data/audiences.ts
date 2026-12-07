@@ -1,5 +1,6 @@
 import type React from 'react';
 import { screens } from '@/data/productScreens';
+import { films, type Film } from '@/data/films';
 import type { ScreenTab } from '@/components/ui/ScreenTabs';
 import { ExploreSparks, AdaptiveTutor, StuckDetection, CodeBuild, LearnerPassport, XPSprigs, ReflectJournal, BoundedSession } from '@/components/icons/students';
 import { IntelligenceHub, WeeklyDigest, AIControl, SmartGrading, FadingTrend } from '@/components/icons/teachers';
@@ -43,6 +44,8 @@ export interface Audience {
   hero: HeroArt;
   /** The audience's problem in their own terms, shown under the hero. Keep claims to what the research supports. */
   problem?: { heading: string; paragraphs: string[] };
+  /** A demo film, shown between the problem and the screens */
+  film?: Film;
   /** Homepage link: a one-line pitch */
   cardLine: string;
   /** Shown in a tab viewer. Keep one "honest about what we don't know" line per page, not one per tab. */
@@ -75,7 +78,8 @@ export const audiences: Audience[] = [
         'In Mentra the work happens with Sprig, and every turn is labelled: on their own, with help, or repeating what Sprig said. Today’s Brief lists what needs you today. It isn’t a cheating detector. It’s a record to teach from, of what a student did in Mentra and only that.',
       ],
     },
-    cardLine: 'See what each student did with help and what they did alone. You make every call.',
+    film: films.teachers,
+    cardLine: 'See what each student did with help and what they did alone, then decide what to do next.',
     proof: [
       {
         eyebrow: "Today's Brief",
@@ -97,8 +101,8 @@ export const audiences: Audience[] = [
       },
       {
         eyebrow: 'Recommendations',
-        title: 'Nothing happens until you approve it',
-        text: "Every recommendation shows what it's based on, what success looks like and when it may be wrong. You approve, modify or dismiss it.",
+        title: 'Mentra suggests. You decide what to do with it.',
+        text: "Every recommendation shows what it's based on, what success looks like and when it may be wrong. You approve, modify or dismiss each one on your list. A student may already see a related suggestion of their own; it doesn't wait for your decision.",
         screen: screens.teacherRecommendation,
       },
       {
@@ -135,8 +139,8 @@ export const audiences: Audience[] = [
           },
           {
             icon: AIControl,
-            title: 'Nothing changes until you approve it',
-            text: "Every recommendation says what it's based on and when it may be wrong. You approve, modify or dismiss it, and your judgment is final.",
+            title: 'You decide what to do with each suggestion',
+            text: "Every recommendation says what it's based on and when it may be wrong. You approve, modify or dismiss each one on your list. A student may already see a related suggestion of their own.",
           },
           {
             icon: KillSwitch,
@@ -297,7 +301,7 @@ export const audiences: Audience[] = [
           { icon: ComplianceShield, title: 'Compliance by architecture', text: 'Dozens of automated policy gates run on every code change, enforcing security, AI safety, and tenant isolation. Audit evidence is generated from real system state — not self-reported assertions.' },
           { icon: RosterIntegration, title: 'Roster integration in days', text: 'Clever, ClassLink, Canvas, Schoology, Google Classroom, OneRoster. Configure once, monitor through a single panel.' },
           { icon: KillSwitch, title: 'AI kill switch', text: 'One toggle disables all AI in under a second. Fails closed — if anything breaks, AI stays off until you say otherwise.' },
-          { icon: Explainability, title: 'No black boxes', text: 'Every AI adaptation is visible with a rationale. Teachers override anything. You can explain it at a board meeting.' },
+          { icon: Explainability, title: 'No black boxes', text: 'Every AI adaptation is visible with a rationale, and teachers can override it. You can explain it at a board meeting.' },
           { icon: SecureExport, title: 'Provable data portability', text: 'Up to 26 data domains in a full archive export. AES-256-GCM encrypted, PII-redacted, consent-verified. Every step auditable.' },
           { icon: ITObservability, title: 'IT observability', text: '19-service health monitoring, AI safety metrics, and FERPA audit logs. Proactive, not reactive.' },
           { icon: TenantIsolation, title: 'Tenant isolation enforced at the database layer', text: "Every Mentra database query runs with a tenant context set by the JWT and verified by Postgres Row-Level Security policies. A bug in application code can't leak data across tenants — the database itself refuses to return it. (A small number of legacy tables are mid-migration to add district-level scoping on top of tenant-level; tracked publicly in our security backlog.)" },

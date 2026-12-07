@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import PageTransition from '../components/layout/PageTransition';
 import Header from '../components/layout/Header';
 import HeroSection from '../components/sections/HeroSection';
+import FilmSection from '../components/sections/FilmSection';
 import ProblemSection from '../components/sections/ProblemSection';
 import ConversationStory from '../components/sections/ConversationStory';
 import HelpLevelDemo from '../components/sections/HelpLevelDemo';
@@ -12,6 +13,7 @@ import PricingSection from '../components/sections/PricingSection';
 import TrustSection from '../components/sections/TrustSection';
 import FAQSection from '../components/sections/FAQSection';
 import Footer from '../components/layout/Footer';
+import { films } from '@/data/films';
 
 const Index = () => {
   useEffect(() => {
@@ -30,9 +32,10 @@ const Index = () => {
     <PageTransition>
     <div className="min-h-screen font-rounded">
       <Header />
-      {/* Arc: promise, the problem, show it (Jordan's story), try it, what the teacher sees, the ask, what a school
+      {/* Arc: promise, the one-minute film, the problem, show it (Jordan's story), try it, what the teacher sees, the ask, what a school
           gets, trust, pricing, objections */}
       <HeroSection />
+      <FilmSection film={films.overview} className="bg-white border-t border-gray-100" />
       <ProblemSection />
       <ConversationStory />
       <HelpLevelDemo />

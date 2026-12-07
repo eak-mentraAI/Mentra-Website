@@ -5,7 +5,7 @@ import { HelpCircle, Power, ShieldCheck, UserCheck, Users } from 'lucide-react';
 // add one here only when it's real and stated the same way everywhere else.
 const items = [
   { icon: Users, label: 'Parents can always say no' },
-  { icon: UserCheck, label: 'Teachers approve every recommendation' },
+  { icon: UserCheck, label: 'Teachers decide on each suggestion they get' },
   { icon: Power, label: 'AI can be switched off' },
   { icon: HelpCircle, label: 'Says “not yet” when unsure' },
   { icon: ShieldCheck, label: 'Data never sold or used for ads' },

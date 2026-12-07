@@ -83,7 +83,7 @@ const sections: LegalSectionItem[] = [
         <ul className="list-disc list-inside text-gray-700 ml-4 space-y-2">
           <li><b>GitHub Pages (GitHub, Inc.)</b> hosts the website and serves every page.</li>
           <li><b>Google Fonts (Google LLC)</b> supplies the fonts on every page.</li>
-          <li><b>YouTube (Google LLC)</b> plays the video on our About page. We use YouTube's privacy-enhanced mode, which doesn't set cookies until you play the video. Once you press play, YouTube's own cookies and storage apply.</li>
+          <li><b>YouTube (Google LLC)</b> plays our videos, in its privacy-enhanced mode. The demo films on the Home, Teachers and Platform pages load nothing from YouTube until you press play. The video on our About page loads YouTube's player as you scroll near it, before you press play. Once you play any video, YouTube's own cookies and storage apply.</li>
           <li><b>Formspree</b> receives the details you type into the "Schedule a call" form, only when you submit it.</li>
         </ul>
       </>
@@ -166,7 +166,7 @@ export default function Cookies() {
         {/* Hero Section */}
         <section className="container mx-auto max-w-3xl px-4 flex flex-col items-center justify-center gap-4 mb-16 relative">
           <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-2">Cookie Policy</h1>
-          <p className="text-gray-600 mb-0 text-center">Last updated: November 30, 2026</p>
+          <p className="text-gray-600 mb-0 text-center">Last updated: December 7, 2026</p>
         </section>
         <section className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto mb-6 rounded-xl border border-mentra-blue/20 bg-mentra-blue/5 px-4 py-3 text-sm text-gray-600">

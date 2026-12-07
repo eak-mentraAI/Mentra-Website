@@ -177,7 +177,7 @@ const unlocks = [
   {
     icon: Users,
     title: 'Teachers in command',
-    description: 'The teacher intelligence hub, full override on every AI decision, and tools that show how students actually think.',
+    description: 'The teacher intelligence hub, control over how much Sprig helps on each assignment, and tools that show how students actually think.',
   },
   {
     icon: ShieldCheck,

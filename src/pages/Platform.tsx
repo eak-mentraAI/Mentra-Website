@@ -6,7 +6,9 @@ import PageTransition from '@/components/layout/PageTransition';
 import { useScheduleCall } from '@/contexts/ScheduleCallContext';
 import { Button } from '@/components/ui/button';
 import SprigOrb from '@/components/ui/SprigOrb';
+import FilmSection from '@/components/sections/FilmSection';
 import ProductStory from '@/components/sections/ProductStory';
+import { films } from '@/data/films';
 import { usePageTitle } from '@/lib/usePageTitle';
 import {
   Database,
@@ -119,7 +121,7 @@ const mentraInternals = [
   },
   {
     title: 'Engine, AI, Human',
-    description: 'Two things read the graph. Fixed rules decide what adults see, like whether help is fading as independent work holds up, so the result can be audited and is the same every time. Sprig grades individual tutoring replies as one input and writes the result up in plain prose. An adult approves it. Nothing acts on a child without an adult in the loop.',
+    description: 'Two things read the graph. Fixed rules decide what adults see, like whether help is fading as independent work holds up, so the result can be audited and is the same every time. Sprig grades individual tutoring replies as one input and writes the result up in plain prose. Teachers decide what to do with each suggestion on their own list. A student may already see a related suggestion of their own, which doesn’t wait for the teacher.',
   },
   {
     title: 'Delivery — into the LMS',
@@ -393,7 +395,7 @@ const Platform = () => {
                 <p className="text-lg text-gray-500">
                   It starts with how a student works through a problem and ends with insight a
                   teacher, parent or student can act on. In between: rules for what each signal
-                  means, a record for each student, and decisions an adult approves.
+                  means, a record for each student, and fixed rules for what adults see.
                 </p>
               </div>
             </AnimateOnScroll>
@@ -511,6 +513,9 @@ const Platform = () => {
             </div>
           </div>
         </section>
+
+        {/* The student film leads into the tabs: one whole session first, then Sprig across the modules */}
+        <FilmSection film={films.student} className="bg-white border-t border-gray-100" />
 
         {/* SPRIG ACROSS MENTRA: the six product tabs, moved here from the homepage */}
         <ProductStory className="bg-gray-50" />
