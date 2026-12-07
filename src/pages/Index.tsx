@@ -32,11 +32,11 @@ const Index = () => {
     <PageTransition>
     <div className="min-h-screen font-rounded">
       <Header />
-      {/* Arc: promise, the one-minute film, the problem, show it (Jordan's story), try it, what the teacher sees, the ask, what a school
-          gets, trust, pricing, objections */}
+      {/* Arc: promise, the problem, the answer in a minute (film), show it turn by turn (Jordan's story), try it, what
+          the teacher sees, the ask, what a school gets, trust, pricing, objections */}
       <HeroSection />
-      <FilmSection film={films.overview} className="bg-white border-t border-gray-100" />
       <ProblemSection />
+      <FilmSection film={films.overview} className="bg-white border-t border-gray-100" />
       <ConversationStory />
       <HelpLevelDemo />
       <TeacherEvidenceSection />
