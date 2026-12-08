@@ -91,29 +91,34 @@ Parents, send these to your school or district. District leaders, send them to e
 5. Who can open my child's record, and how quickly do people lose access when they leave?
 6. How soon will you tell us about a breach, and is that in the contract?
 
-## Where Mentra stands
+## What nobody has solved
 
-We ask schools to trust us with student data too. By our own test, several of our answers aren't strong yet.
+Some of this is hard for everyone, including us, the biggest technology companies and governments.
 
-**In place today**
+- **Nobody knows how long any encryption will last.** The new standards are the best available, and researchers are already testing their limits. They will keep doing so.
+- **New encryption can't protect old copies.** If someone recorded data years ago, no upgrade reaches back to fix it.
+- **AI has to read a question to answer it.** Encryption protects your child's words on the way to the AI company. It can't hide them from that company.
+- **Everyone has to move together.** A connection is only as new as the older of its two ends. When we tested on December 6, some widely used sign-in and class-list services didn't yet accept the new encryption.
 
-- We don't sell student data, use it for ads, or train AI models on it. A parent can ask us to delete their child's data.
-- Raw learning signals, one set of records behind Mentra's insights, are deleted from our live database after 90 days. The insights drawn from them and some other activity records are kept longer. Conversations with Sprig, our AI tutor, and student writing aren't covered by that limit.
-- When Sprig sends a request to the company that provides its language model, the connection sets up its encryption with two methods together, today's and a new NIST standard, so it doesn't rest on one kind of mathematics. We checked this live on December 7. A student's browser can connect to Mentra the same way where the browser supports it (our network provider's work).
+No company can promise to have the final answer. It can hold less, know exactly what it runs, and be ready to change.
 
-**Not done**
+## How Mentra prepares
 
-- **Deletion (question 2).** We don't have an enforced deletion date for every kind of student record, including conversations with Sprig. This is our first priority, ahead of encryption.
-- **Other companies (question 3).** The company that provides Sprig's language model normally deletes what we send within 30 days, but can keep content its safety systems flag for up to two years. We have no agreement that it keeps nothing. We haven't finished confirming training and retention terms for every outside service we use.
-- **Encryption (question 4).** Our other internal services haven't moved to the new encryption. Some outside sign-in and class-list services didn't accept it when we tested them on December 6. Our certificates still use today's methods. Changing sign-in keys with a setting is planned, not switched on.
-- **Staff access and breach notice (questions 5 and 6).** We aren't ready to give full answers yet.
+We're building Mentra to change as the threats do.
 
-We have no finish dates for the deletion or encryption work, so on questions 2 and 4 we fall short of our own test. We haven't answered question 1 here either. Ask us. Our plan is on the [Platform page](/platform#long-term-privacy).
+- **Limit what data is for.** We don't sell student data, use it for ads, or train AI models on it. A parent can ask us to delete their child's data.
+- **Let data expire.** Raw learning signals, one set of records behind Mentra's insights, are deleted from our live database after 90 days. We keep the insights, conversations with Sprig, our AI tutor, and student work for longer.
+- **Know what we run.** We keep an inventory of where Mentra uses encryption, so when the advice changes we know where to look.
+- **Combine methods.** When Sprig sends a request to the company that provides its language model, the connection sets up its encryption with two methods together, today's and a new NIST standard. It's designed so that if one is broken, the other still protects the connection. We checked this on the live system on December 7.
+- **Make change routine.** We're building sign-in so that its keys can be replaced with a setting, not a rebuild.
+- **Be clear about the AI company.** The company that provides Sprig's language model normally deletes what we send within 30 days. It can keep content its safety systems flag for up to two years.
 
-## Listen for names, dates and "not yet"
+Ask us the same six questions, at [hello@mymentra.ai](mailto:hello@mymentra.ai). There's more on the [Platform page](/platform#long-term-privacy).
 
-You don't need to understand the mathematics to judge these answers. Listen for names, dates, and an honest "not yet" that says what happens next.
+## Listen for names, dates and a plan to change
 
-If a company can't tell you what it hasn't solved, it probably hasn't looked. But "not yet" is only a start. Hold every company to finishing, including us.
+You don't need to understand the mathematics to judge these answers. Listen for names and dates. Then listen for how the company will respond when the advice changes, because it will.
+
+Be wary of anyone who says this is solved. Trust the ones who can show you how they're preparing.
 
 Your child can't negotiate for their own privacy in 2045. You can, now.

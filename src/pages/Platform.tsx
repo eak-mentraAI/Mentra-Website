@@ -166,28 +166,19 @@ const proofPoints = [
   },
 ];
 
-type PrivacyCard = {
-  title: string;
-  today?: string;
-  next?: string;
-  body?: string;
-};
-
 // Every line here describes the running system. Re-check it, and the date under the cards, before editing.
-const longTermPrivacy: PrivacyCard[] = [
+const longTermPrivacy = [
   {
     title: 'Keep less',
-    today: 'Raw learning signals, one set of records behind Mentra\'s insights, are deleted from our live database after 90 days. The insights drawn from them and some other activity records are kept longer.',
-    next: 'An enforced deletion date for every kind of student record, including conversations with Sprig. We don\'t have a finish date yet.',
+    body: 'Data that\'s gone can\'t be stolen later. Raw learning signals, one set of records behind Mentra\'s insights, are deleted from our live database after 90 days. We keep the insights, conversations with Sprig and student work for longer.',
   },
   {
-    title: 'Don\'t rest on one kind of mathematics',
-    today: 'When Sprig sends a request to the company that provides its language model, the connection sets up its encryption with two methods together: today\'s and a new NIST standard (technical name: ML-KEM). Last checked on the live system December 7, 2026.',
-    next: 'Move our other internal services, and switch on the ability to change sign-in keys with a setting. We don\'t have a finish date yet.',
+    title: 'Stay ready to change',
+    body: 'We keep an inventory of where Mentra uses encryption. When Sprig sends a request to the company that provides its language model, the connection combines today\'s encryption with a new NIST standard (ML-KEM), so it doesn\'t rest on one kind of mathematics. We\'re building sign-in so its keys can be replaced with a setting.',
   },
   {
-    title: 'Say what we don\'t control',
-    body: 'The company that provides Sprig\'s language model has to read a request to answer it, so encryption can\'t hide it from that company. It normally deletes what we send within 30 days, and can keep content its safety systems flag for up to two years. Some outside sign-in and class-list services didn\'t accept the new encryption when we tested them. And new encryption can\'t protect anything copied before it was switched on.',
+    title: 'Be clear about what\'s hard',
+    body: 'No one can re-protect data that was copied years ago, and an AI company has to read a request to answer it. The company that provides Sprig\'s language model normally deletes what we send within 30 days, and can keep content its safety systems flag for up to two years.',
   },
 ];
 
@@ -555,10 +546,9 @@ const Platform = () => {
                   A plan for encryption that ages
                 </h2>
                 <p className="text-lg text-gray-600">
-                  A student's records can stay sensitive for decades. The encryption that protects them may
-                  not last that long. Quantum computers are one reason. In late 2026, we also learned that AI had
-                  found weaknesses in the mathematics behind some encryption. So we plan for encryption to age.
-                  Our first priority is to keep less, and that work isn't finished.
+                  A student's records can stay sensitive for decades, and no one knows how long any encryption
+                  will last. Quantum computers and AI are both changing the answer. Everyone who holds student
+                  data faces this. Our approach is to keep less, know what we run, and be ready to change.
                 </p>
               </div>
             </AnimateOnScroll>
@@ -568,19 +558,7 @@ const Platform = () => {
                 <AnimateOnScroll key={card.title} delay={i * 100} className="h-full">
                   <div className="h-full bg-white border border-gray-200 rounded-2xl p-6 sm:p-7 space-y-4">
                     <h3 className="text-lg font-bold text-gray-900 text-balance">{card.title}</h3>
-                    {card.body && <p className="text-gray-600 text-sm leading-relaxed">{card.body}</p>}
-                    {card.today && (
-                      <p className="text-gray-600 text-sm leading-relaxed">
-                        <strong className="block text-gray-900">Today</strong>
-                        {card.today}
-                      </p>
-                    )}
-                    {card.next && (
-                      <p className="text-gray-600 text-sm leading-relaxed">
-                        <strong className="block text-gray-900">Next</strong>
-                        {card.next}
-                      </p>
-                    )}
+                    <p className="text-gray-600 text-sm leading-relaxed">{card.body}</p>
                   </div>
                 </AnimateOnScroll>
               ))}
