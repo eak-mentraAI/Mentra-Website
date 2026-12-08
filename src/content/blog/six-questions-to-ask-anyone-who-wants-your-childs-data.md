@@ -97,7 +97,7 @@ Some of this is hard for everyone, including us, the biggest technology companie
 
 - **Nobody knows how long any encryption will last.** The new standards are the best available, and researchers are already testing their limits. They will keep doing so.
 - **New encryption can't protect old copies.** If someone recorded data years ago, no upgrade reaches back to fix it.
-- **AI has to read a question to answer it.** Encryption protects your child's words on the way to the AI company. It can't hide them from that company.
+- **AI has to read a question to answer it.** Encrypting the connection to an AI company can't hide your child's words from that company.
 - **Everyone has to move together.** A connection is only as new as the older of its two ends. When we tested on December 6, some widely used sign-in and class-list services didn't yet accept the new encryption.
 
 No company can promise to have the final answer. It can hold less, know exactly what it runs, and be ready to change.
