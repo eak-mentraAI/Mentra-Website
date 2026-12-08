@@ -31,7 +31,7 @@ const faqSections = [
   {
     section: 'Safety & Privacy',
     questions: [
-      { question: "How do you protect student data?", answer: "By how the system is built, not just by policy. No student uses Mentra until their school has given consent, and a parent's refusal or withdrawal always blocks access. Each district's data is kept separate at the database level, every access is logged in a record that can't be edited, and automated checks stop any change that would break those rules before it ships. Data is never sold or used for ads." },
+      { question: "How do you protect student data?", answer: "By how the system is built, not just by policy. No student uses Mentra until their school has given consent, and a parent's refusal or withdrawal always blocks access. Each district's data is kept separate at the database level, and automated checks stop any change that would break those rules before it ships. Data is never sold or used for ads." },
       { question: "What content filters are in place?", answer: "A multi-layer safety pipeline runs on every interaction: input validation, age-appropriate content filtering, output scanning for PII, and a feedback safety filter designed to stop the AI from handing over answers." },
       { question: "Can parents monitor their child's AI conversations?", answer: "Parents see the shape of their child's work and how it's trending, like how often Sprig is coaching and whether they're becoming more independent. They don't see the conversations themselves, which are the child's private learning space. For specific reasons, such as a safety concern, a parent can request an export of their child's AI conversations. Teachers have full visibility with override capability." },
       { question: "What happens if the AI provides incorrect information?", answer: "Districts have a one-click kill switch that disables all AI in under a second. It fails closed — AI stays off until explicitly re-enabled. Teachers can override any individual adaptation immediately." },
@@ -41,7 +41,7 @@ const faqSections = [
     section: 'Integrations & Architecture',
     questions: [
       { question: "How does Mentra fit with our existing SIS, SSO, and LMS?", answer: "Mentra sits as a layer on top of the systems your district already uses. It rosters from your SIS via OneRoster, single sign-on runs through Clever, ClassLink, Google or Microsoft, and it embeds inside Canvas, Schoology, Google Classroom or Blackboard via LTI 1.3 Advantage, with Deep Linking, NRPS roster sync and AGS grade passback. See the full architecture on our Platform page." },
-      { question: "Can third-party tools read Mentra's cognition data?", answer: "Yes, under district control. Mentra exposes a versioned partner API with OAuth 2.0 + PKCE, scoped access (e.g. cognition.read), and per-district governance. Parent platforms, assessment vendors, and research partners can consume cognition metadata only with the permissions your district grants — every access is logged." },
+      { question: "Can third-party tools read Mentra's cognition data?", answer: "Yes, under district control. Mentra exposes a versioned partner API with OAuth 2.0 + PKCE, scoped access (e.g. cognition.read), and per-district governance. Parent platforms, assessment vendors, and research partners can consume cognition metadata only with the permissions your district grants." },
     ],
   },
   {
