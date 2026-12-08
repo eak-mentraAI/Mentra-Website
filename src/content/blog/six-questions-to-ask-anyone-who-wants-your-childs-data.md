@@ -109,6 +109,7 @@ We're building Mentra to change as the threats do.
 - **Limit what data is for.** We don't sell student data, use it for ads, or train AI models on it. A parent can ask us to delete their child's data.
 - **Let data expire.** Raw learning signals, one set of records behind Mentra's insights, are deleted from our live database after 90 days. We keep the insights, conversations with Sprig, our AI tutor, and student work for longer.
 - **Know what we run.** We keep an inventory of where Mentra uses encryption, so when the advice changes we know where to look.
+- **Encrypt inside, too.** Student conversations and journals are encrypted on their way to Mentra and as they move between our own services.
 - **Combine methods.** When Sprig sends a request to the company that provides its language model, the connection sets up its encryption with two methods together, today's and a new NIST standard. It's designed so that if one is broken, the other still protects the connection. We checked this on the live system on December 7.
 - **Make change routine.** We're building sign-in so that its keys can be replaced with a setting, not a rebuild.
 - **Be clear about the AI company.** The company that provides Sprig's language model normally deletes what we send within 30 days. It can keep content its safety systems flag for up to two years.
