@@ -116,6 +116,9 @@ We make a learning platform, so these questions are for us too. These are our st
 | Conversations with Sprig | Lets Sprig pick up where the lesson left off, and lets the teacher see the student's thinking |
 | Journal entries | Gives the student a place to reflect. Teachers see summaries and safety flags, not the entries |
 | Learning signals, which are records of how a student worked | Help Sprig know when to step back, and show the teacher who is stuck |
+| Teachers' notes and the learning supports they set | Help Sprig and the teacher adjust to the student |
+| Safety alerts and consent records | Get help to a student who may need it, and show that the school gave permission |
+| Sign-in and device details, such as IP address, browser and sign-in times | Keep accounts secure and the app working |
 
 Here's what one signal does. When Sprig helps with a problem, Mentra records how much help it gave and whether the student then solved it. Without that, an answer a student reached alone and an answer they reached after four hints would look the same.
 
@@ -130,6 +133,8 @@ We won't collect precise location, fingerprints, or face or voice prints. If a s
 | Raw learning signals | 90 days after each one is recorded |
 | Insights about how a student learns | 30 days after the account closes, or after two years without a sign-in |
 | Backups | 7 days after each one is made |
+
+Before students start, we'll also publish how long we keep teachers' notes, safety alerts, and consent, sign-in and access-log records.
 
 We'll keep conversations for the school year so a teacher can see how a student's thinking changed. Then they go, because the learning they served is over. Insights last longer so that a student doesn't start from zero each fall.
 
