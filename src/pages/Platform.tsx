@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import AnimateOnScroll from '@/components/ui/AnimateOnScroll';
@@ -165,6 +166,22 @@ const proofPoints = [
   },
 ];
 
+// Every line here describes the running system. Re-check it, and the date under the cards, before editing.
+const longTermPrivacy = [
+  {
+    title: 'Keep less',
+    body: 'Data that\'s gone can\'t be stolen later. Before students join, we\'ll have deletion in place for conversations with Sprig, schoolwork and journals within 30 days after the school year ends. Raw learning signals are deleted from our live database after 90 days.',
+  },
+  {
+    title: 'Stay ready to change',
+    body: 'We keep an inventory of where Mentra uses encryption. The connection that carries requests to the company behind Sprig\'s AI combines today\'s encryption with a new NIST standard (ML-KEM), so it doesn\'t rest on one kind of mathematics. We\'re building sign-in so its keys can be replaced.',
+  },
+  {
+    title: 'Be clear about what\'s hard',
+    body: 'No one can re-protect data that was copied years ago, and an AI company has to process a request to answer it. The company behind Sprig\'s AI normally deletes what we send within 30 days, and can keep content its safety systems flag for up to two years.',
+  },
+];
+
 const standards = [
   { name: 'OneRoster', description: 'Nightly roster sync from the SIS' },
   { name: 'LTI 1.3 Advantage', description: 'Deep Linking, OIDC, NRPS roster, AGS grade passback' },
@@ -280,6 +297,12 @@ const StackLayer: React.FC<{ layer: StackLayerProps; index: number; isLast: bool
 const Platform = () => {
   const { open: openScheduleCall } = useScheduleCall();
   usePageTitle('The Mentra Platform | Cognition Infrastructure for K–12');
+
+  // This page is lazy-loaded, so the browser can look for a linked section before it exists.
+  const { hash } = useLocation();
+  useEffect(() => {
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView({ block: 'start', behavior: 'instant' as ScrollBehavior });
+  }, [hash]);
 
   return (
     <PageTransition>
@@ -511,6 +534,46 @@ const Platform = () => {
                 </AnimateOnScroll>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* LONG-TERM PRIVACY: linked from the "Six Questions" blog post */}
+        <section id="long-term-privacy" className="py-24 bg-gray-50 scroll-mt-16" aria-labelledby="long-term-privacy-heading">
+          <div className="container mx-auto px-4">
+            <AnimateOnScroll>
+              <div className="max-w-3xl mx-auto text-center mb-14">
+                <h2 id="long-term-privacy-heading" className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 text-balance">
+                  A plan for encryption that ages
+                </h2>
+                <p className="text-lg text-gray-600">
+                  A student's records can stay sensitive for decades, and no one knows how long any encryption
+                  will last. Quantum computers and AI are both changing the answer. Everyone who holds student
+                  data faces this. Our approach is to keep less, know what we run, and be ready to change.
+                </p>
+              </div>
+            </AnimateOnScroll>
+
+            <div className="grid lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+              {longTermPrivacy.map((card, i) => (
+                <AnimateOnScroll key={card.title} delay={i * 100} className="h-full">
+                  <div className="h-full bg-white border border-gray-200 rounded-2xl p-6 sm:p-7 space-y-4">
+                    <h3 className="text-lg font-bold text-gray-900 text-balance">{card.title}</h3>
+                    <p className="text-gray-600 text-sm leading-relaxed">{card.body}</p>
+                  </div>
+                </AnimateOnScroll>
+              ))}
+            </div>
+
+            <p className="mt-10 text-center text-sm text-gray-600">
+              Updated December 8, 2026.{' '}
+              <Link
+                to="/blog/six-questions-to-ask-anyone-who-wants-your-childs-data"
+                className="inline-flex items-center gap-1 font-semibold text-mentra-blue hover:underline"
+              >
+                Six questions to ask any vendor
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </Link>
+            </p>
           </div>
         </section>
 
