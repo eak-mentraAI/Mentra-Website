@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import AnimateOnScroll from '@/components/ui/AnimateOnScroll';
@@ -165,6 +166,31 @@ const proofPoints = [
   },
 ];
 
+type PrivacyCard = {
+  title: string;
+  today?: string;
+  next?: string;
+  body?: string;
+};
+
+// Every line here describes the running system. Re-check it, and the date under the cards, before editing.
+const longTermPrivacy: PrivacyCard[] = [
+  {
+    title: 'Keep less',
+    today: 'Raw learning signals, one set of records behind Mentra\'s insights, are deleted from our live database after 90 days. The insights drawn from them and some other activity records are kept longer.',
+    next: 'An enforced deletion date for every kind of student record, including conversations with Sprig. We don\'t have a finish date yet.',
+  },
+  {
+    title: 'Don\'t rest on one kind of mathematics',
+    today: 'When Sprig sends a request to the company that provides its language model, the connection sets up its encryption with two methods together: today\'s and a new NIST standard (technical name: ML-KEM). Last checked on the live system December 7, 2026.',
+    next: 'Move our other internal services, and switch on the ability to change sign-in keys with a setting. We don\'t have a finish date yet.',
+  },
+  {
+    title: 'Say what we don\'t control',
+    body: 'The company that provides Sprig\'s language model has to read a request to answer it, so encryption can\'t hide it from that company. It normally deletes what we send within 30 days, and can keep content its safety systems flag for up to two years. Some outside sign-in and class-list services didn\'t accept the new encryption when we tested them. And new encryption can\'t protect anything copied before it was switched on.',
+  },
+];
+
 const standards = [
   { name: 'OneRoster', description: 'Nightly roster sync from the SIS' },
   { name: 'LTI 1.3 Advantage', description: 'Deep Linking, OIDC, NRPS roster, AGS grade passback' },
@@ -280,6 +306,12 @@ const StackLayer: React.FC<{ layer: StackLayerProps; index: number; isLast: bool
 const Platform = () => {
   const { open: openScheduleCall } = useScheduleCall();
   usePageTitle('The Mentra Platform | Cognition Infrastructure for K–12');
+
+  // This page is lazy-loaded, so the browser can look for a linked section before it exists.
+  const { hash } = useLocation();
+  useEffect(() => {
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView({ block: 'start', behavior: 'instant' as ScrollBehavior });
+  }, [hash]);
 
   return (
     <PageTransition>
@@ -511,6 +543,59 @@ const Platform = () => {
                 </AnimateOnScroll>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* LONG-TERM PRIVACY: linked from the "Six Questions" blog post */}
+        <section id="long-term-privacy" className="py-24 bg-gray-50 scroll-mt-16" aria-labelledby="long-term-privacy-heading">
+          <div className="container mx-auto px-4">
+            <AnimateOnScroll>
+              <div className="max-w-3xl mx-auto text-center mb-14">
+                <h2 id="long-term-privacy-heading" className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 text-balance">
+                  A plan for encryption that ages
+                </h2>
+                <p className="text-lg text-gray-600">
+                  A student's records can stay sensitive for decades. The encryption that protects them may
+                  not last that long. Quantum computers are one reason. In late 2026, we also learned that AI had
+                  found weaknesses in the mathematics behind some encryption. So we plan for encryption to age.
+                  Our first priority is to keep less, and that work isn't finished.
+                </p>
+              </div>
+            </AnimateOnScroll>
+
+            <div className="grid lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+              {longTermPrivacy.map((card, i) => (
+                <AnimateOnScroll key={card.title} delay={i * 100} className="h-full">
+                  <div className="h-full bg-white border border-gray-200 rounded-2xl p-6 sm:p-7 space-y-4">
+                    <h3 className="text-lg font-bold text-gray-900 text-balance">{card.title}</h3>
+                    {card.body && <p className="text-gray-600 text-sm leading-relaxed">{card.body}</p>}
+                    {card.today && (
+                      <p className="text-gray-600 text-sm leading-relaxed">
+                        <strong className="block text-gray-900">Today</strong>
+                        {card.today}
+                      </p>
+                    )}
+                    {card.next && (
+                      <p className="text-gray-600 text-sm leading-relaxed">
+                        <strong className="block text-gray-900">Next</strong>
+                        {card.next}
+                      </p>
+                    )}
+                  </div>
+                </AnimateOnScroll>
+              ))}
+            </div>
+
+            <p className="mt-10 text-center text-sm text-gray-600">
+              Updated December 8, 2026.{' '}
+              <Link
+                to="/blog/six-questions-to-ask-anyone-who-wants-your-childs-data"
+                className="inline-flex items-center gap-1 font-semibold text-mentra-blue hover:underline"
+              >
+                Six questions to ask any vendor
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </Link>
+            </p>
           </div>
         </section>
 
