@@ -1,125 +1,189 @@
 ---
 title: Six Questions to Ask Anyone Who Wants Your Child's Data
-excerpt: In one week, we learned that AI had found weaknesses in the mathematics behind some of today's encryption and, in theory, behind its replacement. Officials see no immediate, widespread threat, but encryption has a shelf life. Here are six questions for any company that wants your child's data, and what a strong answer sounds like.
+excerpt: A child's school records can matter for decades, and AI is changing how long encryption lasts. Here are six questions for any company that holds your child's data, an email you can send today, and the standards Mentra is setting for itself.
 author: Mentra
 date: 2026-12-08
 category: For Families
 tags: [Student Privacy, Data Security, Encryption, AI, Parents, District Leaders]
 image: /images/blog/questions-for-anyone-who-wants-your-childs-data.jpg
 featured: false
-readTime: 7
+readTime: 11
 ---
 
-Twice in one week, we learned that AI had found weaknesses in the mathematics that encryption depends on. US officials say they see no immediate, widespread threat. But both findings are a reason to ask harder questions of any company that holds your child's records.
+A second grader is struggling with reading. The school's software records the scores, the teacher's notes, and what the child typed when they got frustrated.
 
-Here are six, with a weak and a strong answer for each, and a list to paste into an email.
+That child will be looking for a job in the 2040s. A stolen credit card number can be replaced. A record of what you found hard when you were seven can't.
 
-## What happened
+Schools have good reasons to use tools that keep records like these. Families have good reasons to ask how those records are protected, and for how long. Here are six questions for any company that holds them. We answer all six ourselves below.
 
-**The new encryption.** On November 30, an AI lab published papers, based on findings from one of its own AI models, describing how a future quantum computer might attack the mathematics behind the new "post-quantum" standards, the ones built to withstand such computers. [Independent cryptographers](https://cirg.org/statements/1/) say it needs "vastly more computation" than attacks already out of reach and "falls far short of compromising the current NIST standards." They also expect it to be improved.
+## Why ask now
 
-**Today's encryption.** On December 2, the National Security Agency (NSA) [told the people who run national security systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) to "immediately accelerate" their move to post-quantum encryption. AI companies had disclosed discoveries that affect some encryption in use now. Three days later, two AI labs confirmed they had separately found weaknesses in the mathematics behind some of the encryption that protects the internet, unrelated to the November papers.
+In late 2026, AI labs reported two separate findings about encryption, the mathematics that keeps data private. One was a possible future attack on the new "post-quantum" standards, which are meant to withstand quantum computers. [Independent cryptographers](https://cirg.org/statements/1/) said it falls far short of breaking them. The other was a set of weaknesses in some of the encryption in use today. [US agencies said](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) these were not an immediate and widespread threat, and [NIST](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security), which sets US encryption standards, urged organizations to move to the new standards faster.
 
-The government says this is [not "an immediate and widespread threat."](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) Neither officials nor the labs have said publicly which encryption is affected or how practical an attack is. On December 7, the New York Times reported, citing unnamed sources, that it is a widely used kind called elliptic-curve cryptography. Some of those sources called the threat practical. One said it affects only a weaker version. NIST, which sets US encryption standards, [remains confident](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) in the new standards and wants the move to them sped up.
+Those findings won't be the last. AI has [kept improving, especially at mathematics](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026), and we don't expect it to level off. Nobody protecting a child's records should plan as if it will.
 
-## Why it matters for a child
+So today's protection isn't enough on its own, and neither is one upgrade. A company has two jobs: fix the problems it can see now, and build systems that can change quickly when the next one appears. The groundwork for both has to be laid before it's needed, because [data copied today](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) could be unlocked years from now.
 
-Picture a second grader who struggles with reading. The school's software records the scores, the notes, and what the child typed when frustrated. That child will be job hunting in the 2040s.
+## The six questions
 
-The NSA's notice says: "Adversaries are already collecting encrypted information to decrypt once the capabilities become available." A credit card number would have expired by then. A child's learning difficulties, health notes and private worries don't expire. NIST says systems holding data that must stay private for a long time [should move first](https://csrc.nist.gov/pubs/ir/8547/final).
-
-Nobody has shown that school records are being collected this way. But the news showed that encryption has a shelf life, and nobody knows the date. So "it's encrypted" can't be the whole answer. A company needs to keep less, be able to change its encryption quickly, and know what may already have been copied. One that hasn't thought about that hasn't thought seriously about protecting your child's data.
-
-So don't settle for a promise. Ask.
-
-## 1. What do you collect, and what would break if you didn't?
+### 1. What do you collect, and what would break if you didn't?
 
 **A weak answer:** "We collect data to improve the experience."
 
-**A strong answer:** A list. Each item has a reason tied to your child's learning, and the company can name things it chose not to collect.
+**A strong answer:** A list. Each item is tied to something it does for your child's learning, and the company can name things it chose not to collect.
 
-Data that was never collected can't be copied now and read later.
+This question comes first because data that was never collected can't be stolen, now or in 2045.
 
-## 2. When do you delete it, and how would I know?
+### 2. When is each kind of record deleted, and what starts the clock?
 
 **A weak answer:** "We keep data as long as necessary."
 
-**A strong answer:** A published date for each kind of record, including conversations with AI. Written confirmation when it's gone, including from backups and from any company that was sent a copy.
+**A strong answer:** A period for each kind of record, including conversations with AI, and the event that starts it: the day the record was made, the end of the school year, or the day the account closes. Then the same for backups and for copies held by other companies, with written confirmation when it's done.
 
-The rules ask for less than that, but point the same way. The federal children's privacy rule says personal information collected online from children under 13 ["may not be retained indefinitely."](https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule) How it applies when a school gives consent isn't settled. The US Department of Education [recommends](https://studentprivacy.ed.gov/sites/default/files/resource_document/file/Best%20Practices%20for%20Data%20Destruction%20%282019-3-26%29.pdf) signed forms certifying destruction.
+"Ninety days" means little until you know ninety days from what. The US Department of Education [recommends](https://studentprivacy.ed.gov/sites/default/files/resource_document/file/Best%20Practices%20for%20Data%20Destruction%20%282019-3-26%29.pdf) signed forms certifying that data was destroyed.
 
-## 3. Who else gets a copy?
+### 3. Who else gets a copy, and what can they do with it?
 
 **A weak answer:** "We only share with trusted partners."
 
-**A strong answer:** Every company named, with what it receives, how long it keeps it, and whether it may train AI on it.
+**A strong answer:** Every company by name, with what it receives, how long it keeps it, what would make it keep it longer, whether its staff can read it, and whether it can train AI on it.
 
-If the product uses AI, the AI company has to read your child's words to answer them. Encryption on the way there doesn't hide them from that company.
+If a tool uses an outside AI model, the company running that model has to process your child's words to answer them. Encrypting the connection can't hide the words from the company at the other end.
 
-## 4. How fast could you replace your encryption if it had to change tomorrow?
+### 4. What is your plan for replacing your encryption, and what have you already tested?
 
 **A weak answer:** "We use industry-standard encryption."
 
-**A strong answer:** "Here is everywhere we use encryption. Here is what already combines today's methods with the new NIST standards. Here is the date for the rest, before the end of 2030. We can swap a method with a setting, not a rebuild. None of this protects data copied before we switched it on."
+**A strong answer:** A dated plan that starts with the most sensitive systems. A list of what depends on other vendors. Evidence that at least one change has been made and checked on the live system.
 
-The cryptographers who reviewed the November papers advise combining methods built on different mathematics, and systems where "individual schemes can be replaced quickly." In November, US agencies joined Australia's in issuing [questions to ask vendors](https://www.cyber.gov.au/publication/post-quantum-questions-to-ask-your-vendors), which list "reliance on general assurances" as a concern.
+Nobody knows how long any encryption will last, and no upgrade can protect a copy someone already took. What a company can control is how ready it is to change. The cryptographers who reviewed the first finding recommend combining methods built on different mathematics, and designing systems so that any one method can be replaced quickly. For more detailed questions, Australian and US agencies have published [a list to ask vendors](https://www.cyber.gov.au/publication/post-quantum-questions-to-ask-your-vendors).
 
-## 5. Who can open my child's record today?
-
-The Federal Trade Commission [alleged](https://www.ftc.gov/news-events/news/press-releases/2025/12/ftc-takes-action-against-education-technology-provider-failing-secure-students-personal-data) that a hacker reached the data of 10.1 million students at the education company Illuminate with the login of an employee who had left three and a half years earlier.
+### 5. Who can open my child's record today?
 
 **A weak answer:** "Only authorized staff."
 
-**A strong answer:** Named roles, a second sign-in step for every employee, access removed the day someone leaves, and a log of who looked at what.
+**A strong answer:** Named roles at the school and at the company, a second sign-in step for company staff, access removed the day someone leaves, and a log of who looked at what.
 
-## 6. If something goes wrong, when will I hear?
+Not every breach needs new mathematics. The Federal Trade Commission [alleged](https://www.ftc.gov/news-events/news/press-releases/2025/12/ftc-takes-action-against-education-technology-provider-failing-secure-students-personal-data) that a hacker reached the data of 10.1 million students at the education company Illuminate by using the login of an employee who had left three and a half years earlier.
 
-The FTC alleged that Illuminate took nearly two years to notify some districts. The company [settled](https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-gives-final-approval-order-against-illuminate-settling-allegations-it-failed-secure-students).
+### 6. If something goes wrong, who tells me, and how soon?
 
 **A weak answer:** "We'd notify you promptly."
 
-**A strong answer:** A number of hours or days, written into the contract, and a plan the company has practiced.
+**A strong answer:** A number of hours or days, and what starts the count: when the company first suspects a problem, or when it confirms one. Who gets the notice, who tells families, and what the notice will say. All of it in the contract, with a plan the company has practiced.
 
-## Copy these into an email
+The FTC alleged that Illuminate took nearly two years to notify some districts. The company [settled](https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-gives-final-approval-order-against-illuminate-settling-allegations-it-failed-secure-students).
 
-Parents, send these to your school or district. District leaders, send them to every vendor and put the answers in the contract.
+## Send this today
 
-1. What do you collect about my child, and why do you need each item?
-2. On what date is each kind of record deleted, and will you confirm it in writing?
-3. Which other companies receive it, how long do they keep it, and can they train AI on it?
-4. What has moved to the new "post-quantum" encryption standards, when will the rest, and how fast could you replace encryption that had to change?
-5. Who can open my child's record, and how quickly do people lose access when they leave?
-6. How soon will you tell us about a breach, and is that in the contract?
+**Parents:** your school or district chose the tool and holds the agreement, so start there. Send this to the principal and ask them to pass it to whoever handles student data privacy. You can also ask to see the records themselves. The Department of Education's [parent guide to FERPA](https://studentprivacy.ed.gov/resources/parent-guide-family-educational-rights-and-privacy-act-ferpa) explains that right.
 
-## What nobody has solved
+> Subject: Questions about [tool name] and my child's data
+>
+> Hello,
+>
+> My child uses [tool name] at school. Could you, or the company, answer these six questions?
+>
+> 1. What does it collect about my child, and what is each item for?
+> 2. When is each kind of record deleted, including backups, and what starts the clock?
+> 3. Which other companies receive it, how long do they keep it, and can they train AI on it?
+> 4. What is the plan for updating its encryption, and what has been tested so far?
+> 5. Who can open my child's record, at school and at the company?
+> 6. If there is a breach, who tells us, and how soon?
+>
+> If you don't have an answer yet, please tell me who does. Thank you.
 
-Some of this is hard for everyone, including us, the biggest technology companies and governments.
+**District leaders:** ask for the answers in writing during vendor review, then put them in the contract. This is a starting point for your counsel to adapt:
 
-- **Nobody knows how long any encryption will last.** The new standards are the best available, and researchers are already testing their limits. They will keep doing so.
-- **New encryption can't protect old copies.** If someone recorded data years ago, no upgrade reaches back to fix it.
-- **AI has to read a question to answer it.** Encrypting the connection to an AI company can't hide your child's words from that company.
-- **Everyone has to move together.** A connection is only as new as the older of its two ends. When we tested on December 6, some widely used sign-in and class-list services didn't yet accept the new encryption.
+> - **Data and purpose.** Vendor will list each category of student data it collects and the educational purpose of each, and will collect no other category without the District's written approval.
+> - **Deletion.** Vendor will delete each category within [__] days of [triggering event], and from backups within [__] days after that. Vendor will require the same of its subprocessors and will certify deletion in writing.
+> - **Subprocessors.** Vendor will name each subprocessor that receives student data, what it receives, how long it keeps it and any exceptions. No subprocessor may use student data to train AI models. Vendor will give [__] days' notice of any change.
+> - **Encryption.** Vendor will provide a dated plan for moving its most sensitive systems to current NIST standards, identify dependencies on third parties, and report each year on what it has changed and tested.
+> - **Access.** Vendor will limit staff access by role, require multi-factor sign-in, remove access on the day employment ends, and log access to student records.
+> - **Incidents.** Vendor will notify the District within [__] hours of [discovering / confirming] unauthorized access to student data, and will practice its response plan at least once a year.
 
-No company can promise to have the final answer. It can hold less, know exactly what it runs, and be ready to change.
+## Mentra's answers to the same six questions
 
-## How Mentra prepares
+We make a learning platform, so these questions are for us too. These are our standards for every student who joins Mentra. **We won't bring a school's students on until all six are in place and checked on the live system.**
 
-We're building Mentra to change as the threats do.
+### 1. What we collect, and what would break without it
 
-- **Limit what data is for.** We don't sell student data, use it for ads, or train AI models on it. A parent can ask us to delete their child's data.
-- **Let data expire.** Raw learning signals, one set of records behind Mentra's insights, are deleted from our live database after 90 days. We keep the insights, conversations with Sprig, our AI tutor, and student work for longer.
-- **Know what we run.** We keep an inventory of where Mentra uses encryption, so when the advice changes we know where to look.
-- **Encrypt inside, too.** Student conversations and journals are encrypted on their way to Mentra and as they move between our own services.
-- **Combine methods.** When Sprig sends a request to the company that provides its language model, the connection sets up its encryption with two methods together, today's and a new NIST standard. It's designed so that if one is broken, the other still protects the connection. We checked this on the live system on December 7.
-- **Make change routine.** We're building sign-in so that its keys can be replaced with a setting, not a rebuild.
-- **Be clear about the AI company.** The company that provides Sprig's language model normally deletes what we send within 30 days. It can keep content its safety systems flag for up to two years.
+| What we'll collect | What it does for learning |
+| --- | --- |
+| Name, school email and classes | Signs the student in and connects them to their own teacher |
+| Grade, and date of birth if the school provides it | Sets age-appropriate language and safety rules |
+| Schoolwork, including photos of it | Lets Sprig, our AI tutor, and the teacher respond to what the student did |
+| Conversations with Sprig | Lets Sprig pick up where the lesson left off, and lets the teacher see the student's thinking |
+| Journal entries | Gives the student a place to reflect. Teachers see summaries and safety flags, not the entries |
+| Learning signals, which are records of how a student worked | Help Sprig know when to step back, and show the teacher who is stuck |
 
-Ask us the same six questions, at [hello@mymentra.ai](mailto:hello@mymentra.ai). There's more on the [Platform page](/platform#long-term-privacy).
+Here's what one signal does. When Sprig helps with a problem, Mentra records how much help it gave and whether the student then solved it. Without that, an answer a student reached alone and an answer they reached after four hints would look the same.
 
-## Listen for names, dates and a plan to change
+We won't collect precise location, fingerprints, or face or voice prints. If a student adds a photo of their work, we'll remove its hidden location data before the photo is stored or sent anywhere. We don't sell student data, use it for advertising, or train AI models on it.
 
-You don't need to understand the mathematics to judge these answers. Listen for names and dates. Then listen for how the company will respond when the advice changes, because it will.
+### 2. When we delete it, and what starts the clock
 
-Be wary of anyone who says this is solved. Trust the ones who can show you how they're preparing.
+| Record | When we'll delete it |
+| --- | --- |
+| Conversations with Sprig, schoolwork and journals | Within 30 days after the school year ends |
+| Summaries written for teachers from those records | With the records they came from |
+| Raw learning signals | 90 days after each one is recorded |
+| Insights about how a student learns | 30 days after the account closes, or after two years without a sign-in |
+| Backups | 7 days after each one is made |
 
-Your child can't negotiate for their own privacy in 2045. You can, now.
+We'll keep conversations for the school year so a teacher can see how a student's thinking changed. Then they go, because the learning they served is over. Insights last longer so that a student doesn't start from zero each fall.
+
+If a school or parent asks us to delete a child's records, we'll do it within 30 days, including backups. We'll confirm in writing what was deleted and what we had to keep, such as records tied to an open safety concern. We can't delete files a family or school has already downloaded, and copies held by the company behind Sprig's AI follow the terms below.
+
+### 3. Who else will receive it
+
+| Company | What it will receive |
+| --- | --- |
+| Anthropic, which provides the AI model behind Sprig | What a student writes to Sprig, journal text, work and photos Sprig responds to, and the learning context it needs. Teachers' chats with Sprig can include student names |
+| DigitalOcean, which hosts Mentra | Everything we store, and the backups |
+| Cloudflare, which carries traffic between the internet and Mentra | Traffic to and from Mentra, which it can read as it passes through |
+| Google, Microsoft, Clever or ClassLink, if your school uses them | Sign-ins and class lists, under your school's own agreement |
+| Postmark, which sends our email | Teacher emails, which can include student initials |
+| Sentry, which reports software errors | Error details, with personal information filtered out |
+| Canva, only when a teacher adds a Canva design | The design the teacher added |
+
+Anthropic's [commercial terms](https://www.anthropic.com/legal/commercial-terms) bar it from training AI models on what we send. It [normally deletes that content within 30 days](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data). If its automated safety systems flag something as breaking its usage policy, it can keep that content for up to two years and the related safety scores for up to seven. The law can also require it to keep content longer.
+
+Before students start, we'll have an agreement on file with each company we use that bars it from selling student data or using it for advertising, and we'll publish how long each one keeps it. We won't send students' searches to an outside web search company. Students will work from sources their teacher provides.
+
+### 4. Our encryption plan, and what we've tested
+
+We've started with the connection that carries words from Mentra to the company behind Sprig's AI. On December 7, 2026, we tested it from the live service that makes it. It agreed its encryption keys using X25519MLKEM768, which combines a widely used method with ML-KEM, one of the new NIST standards. It's designed so that if one of the two is broken, the other still protects the connection. The same test the day before had shown the older method alone.
+
+That result is for that one connection, and it can't protect anything copied before the change. Here's the rest of the plan:
+
+- **By February 19, 2027:** every connection that carries a student's records will be encrypted, on the way to Mentra and between our own systems. We'll check that each one refuses an unencrypted connection.
+- **Before students start:** we'll have practiced replacing a sign-in key without signing everyone out.
+- **Every three months:** we'll review what still depends on other companies. When we tested on December 6, 2026, some widely used sign-in and class-list services didn't yet accept the new method.
+
+We also keep an inventory of where Mentra uses encryption, so when the advice changes we know where to look. We expect it to change more than once. That's why we're building for the next change, not just this one.
+
+### 5. Who will be able to open a student's record
+
+- **Teachers** will see work and Sprig conversations for students in their own classes, where sharing is allowed. They'll see summaries of journals, not the entries.
+- **School and district administrators** will see totals and settings, not individual conversations.
+- **Parents** will see their own child's learning, and can export their child's conversations with Sprig, once the school links their account.
+- **Mentra staff** will have no access to a child's record by default. For a safety or support need, they'll have to use a second sign-in step and give a reason, and their access will expire. When someone leaves, their access will end the same day.
+
+Every time a record is opened through Mentra, it will be logged.
+
+### 6. When we'll tell you if something goes wrong
+
+We'll tell your child's school within 72 hours of having good reason to believe student data was exposed, even if we're still investigating. If the law or the school's contract requires faster notice, we'll follow that.
+
+The school tells families. We'll give it a plain-language notice saying what happened, which records were involved, what we've done and what families can do, and we'll send updates until it's resolved.
+
+This will be in our contract with each school. We'll practice the plan before the first students start, and twice a year after that.
+
+**Considering Mentra?** Ask us for the evidence behind any of these answers at [hello@mymentra.ai](mailto:hello@mymentra.ai). There's a short version on our [Platform page](/platform#long-term-privacy).
+
+## Keep asking
+
+You don't need to understand the mathematics to judge the answers. Listen for names, dates and evidence. Then ask again next year, because the technology will have moved and the answers should have too.
+
+Use these questions with any tool your child's school adopts, including ours.

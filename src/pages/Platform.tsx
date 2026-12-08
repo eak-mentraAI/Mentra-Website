@@ -170,15 +170,15 @@ const proofPoints = [
 const longTermPrivacy = [
   {
     title: 'Keep less',
-    body: 'Data that\'s gone can\'t be stolen later. Raw learning signals, one set of records behind Mentra\'s insights, are deleted from our live database after 90 days. We keep the insights, conversations with Sprig and student work for longer.',
+    body: 'Data that\'s gone can\'t be stolen later. Before students join, we\'ll have deletion in place for conversations with Sprig, schoolwork and journals within 30 days after the school year ends. Raw learning signals are deleted from our live database after 90 days.',
   },
   {
     title: 'Stay ready to change',
-    body: 'We keep an inventory of where Mentra uses encryption. When Sprig sends a request to the company that provides its language model, the connection combines today\'s encryption with a new NIST standard (ML-KEM), so it doesn\'t rest on one kind of mathematics. We\'re building sign-in so its keys can be replaced with a setting.',
+    body: 'We keep an inventory of where Mentra uses encryption. The connection that carries requests to the company behind Sprig\'s AI combines today\'s encryption with a new NIST standard (ML-KEM), so it doesn\'t rest on one kind of mathematics. We\'re building sign-in so its keys can be replaced.',
   },
   {
     title: 'Be clear about what\'s hard',
-    body: 'No one can re-protect data that was copied years ago, and an AI company has to read a request to answer it. The company that provides Sprig\'s language model normally deletes what we send within 30 days, and can keep content its safety systems flag for up to two years.',
+    body: 'No one can re-protect data that was copied years ago, and an AI company has to process a request to answer it. The company behind Sprig\'s AI normally deletes what we send within 30 days, and can keep content its safety systems flag for up to two years.',
   },
 ];
 
