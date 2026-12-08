@@ -1,6 +1,6 @@
 ---
 title: Six Questions to Ask Anyone Who Wants Your Child's Data
-excerpt: In one week, we learned that AI had found weaknesses in the mathematics behind some of today's encryption and, in theory, behind its replacement. Neither is a known practical attack, but encryption has a shelf life. Here are six questions for any company that wants your child's data, and what a strong answer sounds like.
+excerpt: In one week, we learned that AI had found weaknesses in the mathematics behind some of today's encryption and, in theory, behind its replacement. Officials see no immediate, widespread threat, but encryption has a shelf life. Here are six questions for any company that wants your child's data, and what a strong answer sounds like.
 author: Mentra
 date: 2026-12-08
 category: For Families
@@ -10,7 +10,7 @@ featured: false
 readTime: 7
 ---
 
-Twice in one week, we learned that AI had found weaknesses in the mathematics that encryption depends on. Neither is an emergency. Both are a reason to ask harder questions of any company that holds your child's records.
+Twice in one week, we learned that AI had found weaknesses in the mathematics that encryption depends on. US officials say they see no immediate, widespread threat. But both findings are a reason to ask harder questions of any company that holds your child's records.
 
 Here are six, with a weak and a strong answer for each, and a list to paste into an email.
 
@@ -20,7 +20,7 @@ Here are six, with a weak and a strong answer for each, and a list to paste into
 
 **Today's encryption.** On December 2, the National Security Agency (NSA) [told the people who run national security systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) to "immediately accelerate" their move to post-quantum encryption. AI companies had disclosed discoveries that affect some encryption in use now. Three days later, two AI labs confirmed they had separately found weaknesses in the mathematics behind some of the encryption that protects the internet, unrelated to the November papers.
 
-The government says this is [not "an immediate and widespread threat."](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) Neither officials nor the labs have said publicly which encryption is affected or how practical an attack is. NIST, which sets US encryption standards, [remains confident](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) in the new standards and wants the move to them sped up.
+The government says this is [not "an immediate and widespread threat."](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) Neither officials nor the labs have said publicly which encryption is affected or how practical an attack is. On December 7, the New York Times reported, citing unnamed sources, that it is a widely used kind called elliptic-curve cryptography. Some of those sources called the threat practical. One said it affects only a weaker version. NIST, which sets US encryption standards, [remains confident](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) in the new standards and wants the move to them sped up.
 
 ## Why it matters for a child
 
