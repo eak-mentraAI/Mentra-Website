@@ -67,7 +67,7 @@ const HeroSection = () => {
                 </Button>
               </div>
               <nav id="personas" aria-label="Mentra for you" className="flex flex-col items-center lg:items-start gap-2.5 pt-2">
-                <span className="text-xs font-semibold uppercase tracking-[0.16em] text-gray-500">Built for</span>
+                <span className="text-xs font-semibold uppercase tracking-[0.16em] text-gray-500">Who it&rsquo;s for</span>
                 <ul className="flex flex-nowrap justify-center lg:justify-start gap-1 sm:gap-2">
                   {audienceLinks.map(({ to, label, icon: Icon, tint }) => (
                     <li key={to}>

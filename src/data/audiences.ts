@@ -54,7 +54,7 @@ export interface Audience {
   pilot?: PilotRow[];
   /** Persona whose stat tiles appear on the page, if any */
   statsPersonaId?: string;
-  /** Show the shared "Built for growing minds" trust block. Off where the page already makes those points. */
+  /** Show the shared "For growing minds" trust block. Off where the page already makes those points. */
   showTrust?: boolean;
   features: FeatureGroup[];
   /** Optional pointer to a deeper page, e.g. the Platform page for IT */

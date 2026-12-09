@@ -59,7 +59,7 @@ const StudyModeComparison = () => (
                 Built for a class, not one student
               </h2>
               <p className="text-lg text-gray-700 leading-relaxed">
-                Free AI tools now coach students and summarise their chats for teachers. Mentra is built for a
+                Free AI tools now coach students and summarise their chats for teachers. Mentra does a
                 different job: showing a teacher what each student did with help, and what they did on their own.
               </p>
             </div>
