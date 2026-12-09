@@ -5,6 +5,7 @@ import HeroSection from '../components/sections/HeroSection';
 import FilmSection from '../components/sections/FilmSection';
 import ProblemSection from '../components/sections/ProblemSection';
 import ConversationStory from '../components/sections/ConversationStory';
+import ModulesSection from '../components/sections/ModulesSection';
 import HelpLevelDemo from '../components/sections/HelpLevelDemo';
 import TeacherEvidenceSection from '../components/sections/TeacherEvidenceSection';
 import HomeWalkthroughCta from '../components/sections/HomeWalkthroughCta';
@@ -37,6 +38,7 @@ const Index = () => {
       <HeroSection />
       <ProblemSection />
       <FilmSection film={films.overview} className="bg-white border-t border-gray-100" />
+      <ModulesSection />
       <ConversationStory />
       <HelpLevelDemo />
       <TeacherEvidenceSection />
