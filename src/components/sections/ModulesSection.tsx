@@ -104,7 +104,7 @@ const ModulesSection = () => (
             </h2>
             <p className="text-lg text-gray-700 leading-relaxed">
               Asking Sprig a question is one way in. Students also investigate claims, write code, direct AI, and
-              reflect on how they learn, each in a module built around its own learning loop. In every one, Sprig
+              reflect on how they learn, each with its own learning loop. In every one, Sprig
               hands the thinking back to the student.
             </p>
           </div>

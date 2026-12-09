@@ -62,7 +62,7 @@ const TrustSection = ({ className = 'bg-gray-50', showScreen = true }: TrustSect
         <AnimateOnScroll>
           <div className="lg:sticky lg:top-28 space-y-8">
             <h2 id="trust-heading" className="text-3xl sm:text-4xl font-bold text-gray-900 text-balance">
-              Built for growing minds. Designed for <BrandGradient>the adults who protect them</BrandGradient>.
+              For growing minds, and <BrandGradient>the adults who protect them</BrandGradient>.
             </h2>
             {!showScreen && (
               <img
