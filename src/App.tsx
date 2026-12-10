@@ -82,8 +82,8 @@ function AnimatedRoutes() {
         <Route path="/terms" element={<Terms />} />
         <Route path="/cookies" element={<Cookies />} />
         {/* Redirects for old routes */}
-        <Route path="/how-it-works" element={<RedirectToHash hash="the-story" />} />
-        <Route path="/students" element={<RedirectToHash hash="the-story" />} />
+        <Route path="/how-it-works" element={<Navigate to="/platform#the-story" replace />} />
+        <Route path="/students" element={<Navigate to="/platform#the-story" replace />} />
         <Route path="/institutions" element={<Navigate to="/schools" replace />} />
         <Route path="/districts" element={<Navigate to="/schools" replace />} />
         <Route path="/pricing" element={<RedirectToHash hash="pricing" />} />

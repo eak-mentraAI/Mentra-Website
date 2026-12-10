@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/button';
 import SprigOrb from '@/components/ui/SprigOrb';
 import FilmSection from '@/components/sections/FilmSection';
 import ProductStory from '@/components/sections/ProductStory';
+import ConversationStory from '@/components/sections/ConversationStory';
 import { films } from '@/data/films';
 import { usePageTitle } from '@/lib/usePageTitle';
 import {
@@ -580,11 +581,15 @@ const Platform = () => {
         {/* The student film leads into the tabs: one whole session first, then Sprig across the modules */}
         <FilmSection film={films.student} className="bg-white border-t border-gray-100" />
 
+        {/* HOW IT WORKS, TURN BY TURN: Jordan's conversation, moved here from the homepage (the homepage's film tells
+            the same story in a minute) */}
+        <ConversationStory />
+
         {/* SPRIG ACROSS MENTRA: the six product tabs, moved here from the homepage */}
-        <ProductStory className="bg-gray-50" />
+        <ProductStory className="bg-white" />
 
         {/* STANDARDS & INTEGRATIONS */}
-        <section className="py-24 bg-white">
+        <section className="py-24 bg-gray-50">
           <div className="container mx-auto px-4">
             <AnimateOnScroll>
               <div className="max-w-3xl mx-auto text-center mb-14">
@@ -605,7 +610,7 @@ const Platform = () => {
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 max-w-5xl mx-auto">
               {standards.map((s, i) => (
                 <AnimateOnScroll key={s.name} delay={i * 50}>
-                  <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 sm:p-6 hover:border-mentra-blue/40 transition-colors">
+                  <div className="bg-white border border-gray-200 rounded-xl p-5 sm:p-6 hover:border-mentra-blue/40 transition-colors">
                     <div className="font-mono text-sm sm:text-base font-bold text-gray-900 mb-1.5">
                       {s.name}
                     </div>

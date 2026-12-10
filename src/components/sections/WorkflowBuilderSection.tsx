@@ -1,6 +1,4 @@
 import React from 'react';
-import AnimateOnScroll from '@/components/ui/AnimateOnScroll';
-import BrandGradient from '@/components/ui/BrandGradient';
 import ScreenTabs, { type ScreenTab } from '@/components/ui/ScreenTabs';
 import type { Screen } from '@/data/productScreens';
 
@@ -92,37 +90,25 @@ const steps: ScreenTab[] = [
   },
 ];
 
+/** The one worked example inside ModulesSection: a single real Workflow Builder run, step by step. */
 const WorkflowBuilderSection = () => (
-  <section id="workflow-builder" className="py-16 sm:py-20 bg-white scroll-mt-20" aria-labelledby="workflow-builder-heading">
-    <div className="container mx-auto px-4">
-      <div className="max-w-6xl mx-auto space-y-10">
-        <AnimateOnScroll>
-          <div className="max-w-3xl space-y-5">
-            <p className="text-sm font-semibold uppercase tracking-[0.16em] text-mentra-blue">Ready for what&rsquo;s next</p>
-            <h2 id="workflow-builder-heading" className="text-3xl sm:text-4xl font-bold text-gray-900 text-balance">
-              Work is changing. <BrandGradient>What it takes to be a great human</BrandGradient> doesn&rsquo;t.
-            </h2>
-            <p className="text-lg text-gray-700 leading-relaxed">
-              That&rsquo;s why Mentra has modules like Workflow Builder, to help students adapt to a new world of work,
-              and others like Signal &amp; Noise for systems thinking and Journaling for healthy emotional balance.
-            </p>
-            <p className="text-lg text-gray-700 leading-relaxed">
-              Here&rsquo;s Workflow Builder teaching a new skill for the modern workplace: agent orchestration.
-            </p>
-          </div>
-        </AnimateOnScroll>
-
-        <AnimateOnScroll>
-          <ScreenTabs tabs={steps} label="Workflow Builder, step by step" signals="none" />
-        </AnimateOnScroll>
-
-        <p className="text-xs text-gray-500 leading-relaxed max-w-3xl">
-          Jordan is a simulated student. Jordan&rsquo;s goal, prompts, answer and revision were written for this demo after
-          reading the live output. Every agent and Sprig line shown is real, unedited output from the app.
-        </p>
-      </div>
+  <div id="workflow-builder" className="scroll-mt-20 space-y-6">
+    <div className="max-w-3xl space-y-3">
+      <h3 id="workflow-builder-heading" className="text-2xl font-bold text-gray-900 text-balance">
+        One module, one real run: Workflow Builder
+      </h3>
+      <p className="text-lg text-gray-700 leading-relaxed">
+        Here&rsquo;s Workflow Builder teaching a new skill for the modern workplace: agent orchestration.
+      </p>
     </div>
-  </section>
+
+    <ScreenTabs tabs={steps} label="Workflow Builder, step by step" signals="none" />
+
+    <p className="text-xs text-gray-500 leading-relaxed max-w-3xl">
+      Jordan is a simulated student. Jordan&rsquo;s goal, prompts, answer and revision were written for this demo after
+      reading the live output. Every agent and Sprig line shown is real, unedited output from the app.
+    </p>
+  </div>
 );
 
 export default WorkflowBuilderSection;

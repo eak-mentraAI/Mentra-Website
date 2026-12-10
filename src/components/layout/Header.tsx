@@ -81,7 +81,7 @@ const Header = () => {
   };
 
   const navItems = [
-    { name: 'How It Works', href: '/#the-story', anchor: 'the-story' },
+    { name: 'How It Works', href: '/#film', anchor: 'film' },
     { name: 'Platform', href: '/platform', anchor: null },
     { name: 'Who it’s for', href: '/#personas', anchor: 'personas' },
     { name: 'Pricing', href: '/#pricing', anchor: 'pricing' },

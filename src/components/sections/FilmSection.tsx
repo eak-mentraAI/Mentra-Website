@@ -5,10 +5,10 @@ import { FILM_DISCLOSURE, type Film } from '@/data/films';
 import { cn } from '@/lib/utils';
 
 /** One demo film with its heading, a line on what it shows, and the disclosure every film needs beside it. */
-const FilmSection = ({ film, className = 'bg-white' }: { film: Film; className?: string }) => {
+const FilmSection = ({ film, className = 'bg-white', id }: { film: Film; className?: string; id?: string }) => {
   const headingId = useId();
   return (
-    <section className={cn('py-16 sm:py-20', className)} aria-labelledby={headingId}>
+    <section id={id} className={cn('py-16 sm:py-20 scroll-mt-16', className)} aria-labelledby={headingId}>
       <div className="container mx-auto px-4">
         <AnimateOnScroll className="max-w-[60rem] mx-auto">
           <div className="max-w-2xl mx-auto text-center mb-8 sm:mb-10">

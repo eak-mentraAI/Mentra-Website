@@ -7,6 +7,7 @@ import PageTransition from '@/components/layout/PageTransition';
 import AnimateOnScroll from '@/components/ui/AnimateOnScroll';
 import FilmSection from '@/components/sections/FilmSection';
 import ScreenStory from '@/components/sections/ScreenStory';
+import StudyModeComparison from '@/components/sections/StudyModeComparison';
 import { Button } from '@/components/ui/button';
 import TrustSection from '@/components/sections/TrustSection';
 import { useScheduleCall } from '@/contexts/ScheduleCallContext';
@@ -62,7 +63,7 @@ const AudiencePage = ({ audienceId }: { audienceId: Audience['id'] }) => {
                       variant="outline"
                       className="border-gray-300 text-gray-700 hover:bg-gray-50 px-8 py-4 rounded-full font-medium text-lg"
                     >
-                      <Link to="/#the-story">See Sprig in action</Link>
+                      <Link to="/platform#the-story">See Sprig in action</Link>
                     </Button>
                   </div>
                 </div>
@@ -106,9 +107,12 @@ const AudiencePage = ({ audienceId }: { audienceId: Audience['id'] }) => {
           {/* Proof: real screens as one pinned scroll scene, the same motion as the homepage story */}
           <ScreenStory beats={audience.proof} label={`${audience.eyebrow}: real screens`} note={SHOWCASE_DISCLOSURE} />
 
+          {/* How Mentra differs from free AI tools (schools): moved here from the homepage, for the buyer comparing */}
+          {audienceId === 'schools' && <StudyModeComparison />}
+
           {/* Pilot plan (schools) */}
           {audience.pilot && (
-            <section id="pilot-plan" className="py-24 bg-white scroll-mt-20" aria-labelledby="pilot-heading">
+            <section id="pilot-plan" className="py-24 bg-white border-t border-gray-100 scroll-mt-20" aria-labelledby="pilot-heading">
               <div className="container mx-auto max-w-4xl px-4">
                 <AnimateOnScroll>
                   <h2 id="pilot-heading" className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4 text-center text-balance">
