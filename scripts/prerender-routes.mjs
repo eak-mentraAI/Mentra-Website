@@ -80,8 +80,8 @@ const PAGES = {
 
 /** Old routes. Mirrors the redirects in src/App.tsx. */
 const REDIRECTS = {
-  '/how-it-works': '/#the-story',
-  '/students': '/#the-story',
+  '/how-it-works': '/platform#the-story',
+  '/students': '/platform#the-story',
   '/institutions': '/schools',
   '/districts': '/schools',
   '/pricing': '/#pricing',

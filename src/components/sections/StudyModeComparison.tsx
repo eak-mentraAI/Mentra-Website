@@ -4,8 +4,8 @@ import { ArrowRight, Check, X } from 'lucide-react';
 import AnimateOnScroll from '@/components/ui/AnimateOnScroll';
 import { cn } from '@/lib/utils';
 
-// "Built for a class, not one student": a summary of what the reader has just seen, placed after the evidence
-// section. It states what Mentra gives a school rather than arguing with any named product. The free-tools column
+// "Built for a class, not one student", on the Schools page (moved from the homepage 2026-12-10). A summary of the
+// evidence: it states what Mentra gives a school rather than arguing with any named product. The free-tools column
 // describes free study modes and AI chat summaries generally (see the Mentra App repo's reports/K12 teacher insight
 // competitor teardown.md: none documents separating helped from unaided work, or saying it cannot tell). Where the
 // teardown says nothing either way (families, safeguards), there's no row to cross out: those sit below the table
