@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import AnimateOnScroll from '@/components/ui/AnimateOnScroll';
 import BrandGradient from '@/components/ui/BrandGradient';
-import WorkflowBuilderSection from '@/components/sections/WorkflowBuilderSection';
 import FilmDialogButton from '@/components/ui/FilmDialogButton';
 import { moduleFilms, type ModuleFilm } from '@/data/films';
 
@@ -131,15 +130,11 @@ const ModulesSection = () => (
         </div>
 
         <AnimateOnScroll>
-          <WorkflowBuilderSection />
-        </AnimateOnScroll>
-
-        <AnimateOnScroll>
           <Link
             to="/platform#see-it-in-action"
             className="inline-flex items-center gap-2 font-semibold text-mentra-blue hover:underline underline-offset-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-mentra-blue rounded"
           >
-            See real screens from six modules
+            See real screens from six modules, and a full Workflow Builder run
             <ArrowRight className="w-4 h-4" aria-hidden="true" />
           </Link>
         </AnimateOnScroll>
