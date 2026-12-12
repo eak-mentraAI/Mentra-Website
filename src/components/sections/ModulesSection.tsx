@@ -4,6 +4,8 @@ import { ArrowRight } from 'lucide-react';
 import AnimateOnScroll from '@/components/ui/AnimateOnScroll';
 import BrandGradient from '@/components/ui/BrandGradient';
 import WorkflowBuilderSection from '@/components/sections/WorkflowBuilderSection';
+import FilmDialogButton from '@/components/ui/FilmDialogButton';
+import { moduleFilms, type ModuleFilm } from '@/data/films';
 
 // "Is Mentra just an AI chatbot?", answered with the student modules under Edward's framing (2026-12-09): work is
 // changing, but what it takes to be a great human doesn't. Modules are grouped by the kind of skill each one grows,
@@ -18,7 +20,8 @@ import WorkflowBuilderSection from '@/components/sections/WorkflowBuilderSection
 // check-ins); Workflow Builder to its Canvas mode (AgentWorkbench.tsx, WorkflowEvaluationPanel.tsx). Don't describe
 // Orchestration mode, Orcha building flows, or per-student workflow scores for teachers: as of 2026-12-09 those are
 // placeholders or unmounted.
-type Module = { name: string; does: string; sprig: string };
+// Each module's film plays in a dialog from a button on the module's name line, so the films add no length.
+type Module = { name: string; does: string; sprig: string; film: ModuleFilm };
 type Group = { title: string; blurb: string; modules: Module[] };
 
 const groups: Group[] = [
@@ -28,16 +31,19 @@ const groups: Group[] = [
     modules: [
       {
         name: 'Workflow Builder',
+        film: moduleFilms.workflowBuilder,
         does: 'Connect AI agents into a flow toward a goal you set, then run it.',
         sprig: 'Checks the flow against the goal, then names what worked and what to try next.',
       },
       {
         name: 'Context Coding',
+        film: moduleFilms.contextCoding,
         does: 'Write and debug real programs.',
         sprig: 'Asks what the code is really doing instead of handing over a fix.',
       },
       {
         name: 'Prompt Engineering',
+        film: moduleFilms.promptEngineering,
         does: 'Write prompts for an AI and see what comes back. A foundation, like addition on the way to calculus.',
         sprig: 'Scores the craft and names one thing to fix.',
       },
@@ -49,26 +55,31 @@ const groups: Group[] = [
     modules: [
       {
         name: 'Investigations',
+        film: moduleFilms.investigations,
         does: 'Test a claim by asking why, one level deeper each time, and map cause and effect.',
         sprig: 'Points at the vaguest step and asks what has to happen first.',
       },
       {
         name: 'Signal & Noise',
+        film: moduleFilms.signalNoise,
         does: 'Rank AI-written explanations and say how sure you are.',
         sprig: 'Coaches how the student judged, not which one they picked.',
       },
       {
         name: 'Free Explore',
+        film: moduleFilms.freeExplore,
         does: 'Follow a question of your own wherever it leads.',
         sprig: 'Explains, then offers a way to test the idea for yourself.',
       },
       {
         name: 'Journaling',
+        film: moduleFilms.journaling,
         does: 'Write about what you’re learning and how it’s going.',
         sprig: 'Reflects back the strengths the entry shows, and one next step.',
       },
       {
         name: 'My Goals',
+        film: moduleFilms.myGoals,
         does: 'Set goals and check in on them.',
         sprig: 'Checks each goal is specific and measurable, and suggests how to sharpen it.',
       },
@@ -103,7 +114,10 @@ const ModulesSection = () => (
                 <ul className="mt-5 divide-y divide-gray-200">
                   {group.modules.map((m) => (
                     <li key={m.name} className="py-4 first:pt-0 last:pb-0">
-                      <p className="font-semibold text-gray-900">{m.name}</p>
+                      <div className="flex items-center justify-between gap-3">
+                        <p className="font-semibold text-gray-900">{m.name}</p>
+                        <FilmDialogButton film={m.film} />
+                      </div>
                       <p className="mt-1 text-[15px] leading-snug text-gray-700">{m.does}</p>
                       <p className="mt-1.5 text-[15px] leading-snug text-gray-500">
                         <span className="font-medium text-mentra-blue">Sprig:</span> {m.sprig}

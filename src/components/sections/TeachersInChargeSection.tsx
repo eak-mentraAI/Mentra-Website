@@ -4,6 +4,8 @@ import { ArrowRight } from 'lucide-react';
 import AnimateOnScroll from '@/components/ui/AnimateOnScroll';
 import HelpLevelDemo from '@/components/sections/HelpLevelDemo';
 import { SHOWCASE_DISCLOSURE } from '@/data/productScreens';
+import FilmDialogButton from '@/components/ui/FilmDialogButton';
+import { moduleFilms } from '@/data/films';
 
 // The homepage's one section on control and evidence. It merges three earlier sections: the help-level slider
 // (HelpLevelDemo), what the teacher sees (the Independence Report, from TeacherEvidenceSection) and who controls the
@@ -14,8 +16,9 @@ import { SHOWCASE_DISCLOSURE } from '@/data/productScreens';
 // - report labels: independence_evidence.py; "not enough data yet": help_intensity_rollup.py
 // - recommendations say when they may be wrong, and the teacher approves, modifies or dismisses: RecommendationCard.tsx
 // - help steps back after real unaided success: CoachingPolicy / scaffold_calibration.py
+// The Assignments film shows the teacher's per-assignment help setting, so it plays from the Teachers card.
 const governance = [
-  { who: 'Teachers', control: 'Set how much AI help each assignment allows, down to none.' },
+  { who: 'Teachers', control: 'Set how much AI help each assignment allows, down to none.', film: moduleFilms.assignments },
   { who: 'Schools', control: 'Choose which modules their students can use.' },
   { who: 'Districts', control: 'Can switch off all AI at once, and it stays off until they turn it back on.' },
 ];
@@ -55,7 +58,10 @@ const TeachersInChargeSection = () => (
           <ul className="grid gap-3 sm:grid-cols-3" aria-label="Who controls the AI">
             {governance.map((g) => (
               <li key={g.who} className="rounded-2xl border border-gray-200 bg-white px-5 py-4">
-                <p className="text-sm font-semibold text-gray-900">{g.who}</p>
+                <div className="flex items-center justify-between gap-3">
+                  <p className="text-sm font-semibold text-gray-900">{g.who}</p>
+                  {'film' in g && g.film && <FilmDialogButton film={g.film} />}
+                </div>
                 <p className="mt-1 text-[15px] leading-snug text-gray-700">{g.control}</p>
               </li>
             ))}
