@@ -60,6 +60,8 @@ export interface ModuleFilm {
   length: string;
   /** Spoken length for the button's accessible name, e.g. "2 minutes" */
   spokenLength: string;
+  /** Local still from the film, path without the width suffix: `${poster}-640.webp` and `${poster}-1280.webp` */
+  poster: string;
   disclosure: string;
 }
 
@@ -69,6 +71,7 @@ export const moduleFilms = {
     title: 'Mentra Investigations: checking a claim before you believe it',
     length: '1:55',
     spokenLength: '2 minutes',
+    poster: '/images/product/film-investigations-poster',
     disclosure:
       "Recorded December 2026 on the Mentra pilot. Leo and Elena are fictional; all data is synthetic. Leo's answers and reasoning were written by our team; Sprig's questions and reflection are real outputs, unedited. Narration is AI-generated. Some settings shown may differ from what your district has; ask us what is on.",
   },
@@ -77,6 +80,7 @@ export const moduleFilms = {
     title: 'Mentra Signal & Noise: weighing answers and deciding which to trust',
     length: '2:06',
     spokenLength: '2 minutes',
+    poster: '/images/product/film-signal-noise-poster',
     disclosure:
       "Recorded December 2026 on the Mentra pilot. Ava and Elena are fictional; all data is synthetic. Ava's choices and words were written by our team in response to the live output. Sprig's pieces and coaching are real, unedited output. Elena's view was filmed after a later run of the same challenge. Narration is AI-generated.",
   },
@@ -85,6 +89,7 @@ export const moduleFilms = {
     title: 'Mentra Free Explore: asking your own questions, and following them',
     length: '2:01',
     spokenLength: '2 minutes',
+    poster: '/images/product/film-free-explore-poster',
     disclosure:
       "Recorded December 2026. Students, teachers and families are fictional; all data is synthetic. Priya's questions, answer and reflection were written by our team; Sprig's replies are real outputs, unedited. Narration is AI-generated. Some settings shown may differ from what your district has; ask us what is on.",
   },
@@ -93,6 +98,7 @@ export const moduleFilms = {
     title: 'Mentra Context Coding: checking that a program does what you meant',
     length: '2:01',
     spokenLength: '2 minutes',
+    poster: '/images/product/film-context-coding-poster',
     disclosure:
       "Recorded December 2026. Students and families are fictional; all data is synthetic. Priya's plan, code and checks were written by our team; Sprig's reply and Sprig's version are real outputs, unedited. Narration is AI-generated. Some settings shown may differ from what your district has; ask us what is on.",
   },
@@ -101,6 +107,7 @@ export const moduleFilms = {
     title: 'Mentra Prompt Engineering: telling an AI clearly what you want',
     length: '1:52',
     spokenLength: '2 minutes',
+    poster: '/images/product/film-prompt-engineering-poster',
     disclosure:
       "Recorded December 2026. Students and families are fictional; all data is synthetic. Priya's prompts were written by our team; Sprig's feedback is a real output, unedited. Narration is AI-generated. Some settings shown may differ from what your district has; ask us what is on.",
   },
@@ -109,6 +116,7 @@ export const moduleFilms = {
     title: 'Mentra Workflow Builder: directing a team of AI agents',
     length: '1:59',
     spokenLength: '2 minutes',
+    poster: '/images/product/film-workflow-builder-poster',
     disclosure:
       "Recorded December 2026 on the Mentra pilot. Jordan is a simulated student: Jordan's goal, prompts, answer and revision were written by our team in response to the live output. Every agent and Sprig line shown is real, unedited output from one run. All data is synthetic. Narration is AI-generated.",
   },
@@ -117,6 +125,7 @@ export const moduleFilms = {
     title: 'Mentra Journaling: noticing what you feel, and choosing what to do with it',
     length: '1:53',
     spokenLength: '2 minutes',
+    poster: '/images/product/film-journaling-poster',
     disclosure:
       "Recorded December 2026. Students and families are fictional; all data is synthetic. Priya's entry was written by our team; Sprig's reading is a real output, unedited. The card on what adults see was made for this video. Narration is AI-generated. Some settings shown may differ from what your district has; ask us what is on.",
   },
@@ -125,6 +134,7 @@ export const moduleFilms = {
     title: 'Mentra My Goals: steering your own learning',
     length: '1:57',
     spokenLength: '2 minutes',
+    poster: '/images/product/film-my-goals-poster',
     disclosure:
       "Recorded December 2026 on the Mentra pilot. Jordan and Sam are fictional; all data is synthetic. Jordan's goal and check-ins were written by our team in response to the live output. Sprig's goal checks are real, unedited output. Check-ins were filmed the same day. Narration is AI-generated.",
   },
@@ -133,6 +143,7 @@ export const moduleFilms = {
     title: 'Mentra Assignments: knowing what you know, and when to ask for help',
     length: '2:09',
     spokenLength: '2 minutes',
+    poster: '/images/product/film-assignments-poster',
     disclosure:
       "Recorded December 2026 on the Mentra pilot. Zoe and Elena are fictional; all data is synthetic. Zoe's answers and reasoning were written by our team; Sprig's hint is a real output, unedited. Narration is AI-generated. Some settings shown may differ from what your district has; ask us what is on.",
   },

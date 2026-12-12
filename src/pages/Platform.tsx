@@ -8,9 +8,6 @@ import { useScheduleCall } from '@/contexts/ScheduleCallContext';
 import { Button } from '@/components/ui/button';
 import SprigOrb from '@/components/ui/SprigOrb';
 import FilmSection from '@/components/sections/FilmSection';
-import ProductStory from '@/components/sections/ProductStory';
-import ConversationStory from '@/components/sections/ConversationStory';
-import WorkflowBuilderSection from '@/components/sections/WorkflowBuilderSection';
 import { films } from '@/data/films';
 import { usePageTitle } from '@/lib/usePageTitle';
 import {
@@ -579,27 +576,10 @@ const Platform = () => {
           </div>
         </section>
 
-        {/* The student film leads into the tabs: one whole session first, then Sprig across the modules */}
+        {/* The student film: one whole session, which no other page shows. The homepage already carries Jordan's
+            conversation (its film and the help slider) and every module's film, so /platform doesn't repeat them; it
+            covers what the homepage doesn't: the stack, what Mentra records, privacy over time, and integrations. */}
         <FilmSection film={films.student} className="bg-white border-t border-gray-100" />
-
-        {/* HOW IT WORKS, TURN BY TURN: Jordan's conversation, moved here from the homepage (the homepage's film tells
-            the same story in a minute) */}
-        <ConversationStory />
-
-        {/* SPRIG ACROSS MENTRA: the six product tabs, moved here from the homepage */}
-        <ProductStory className="bg-white" />
-
-        {/* ONE MODULE, ONE REAL RUN: the Workflow Builder walkthrough, moved here from the homepage, where its film
-            plays from the module list instead */}
-        <section className="pb-24 bg-white" aria-labelledby="workflow-builder-heading">
-          <div className="container mx-auto px-4">
-            <div className="max-w-6xl mx-auto">
-              <AnimateOnScroll>
-                <WorkflowBuilderSection />
-              </AnimateOnScroll>
-            </div>
-          </div>
-        </section>
 
         {/* STANDARDS & INTEGRATIONS */}
         <section className="py-24 bg-gray-50">

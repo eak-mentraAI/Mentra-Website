@@ -1,9 +1,8 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
+import React, { useRef } from 'react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 import AnimateOnScroll from '@/components/ui/AnimateOnScroll';
 import BrandGradient from '@/components/ui/BrandGradient';
-import FilmDialogButton from '@/components/ui/FilmDialogButton';
+import { FilmCard } from '@/components/ui/FilmDialogButton';
 import { moduleFilms, type ModuleFilm } from '@/data/films';
 
 // "Is Mentra just an AI chatbot?", answered with the student modules under Edward's framing (2026-12-09): work is
@@ -14,18 +13,21 @@ import { moduleFilms, type ModuleFilm } from '@/data/films';
 // Ask Sprig has no kind of its own: it is the way in, shown in the film above. Left out: Units (behind
 // VITE_ENABLE_CURRICULUM_UI), Assignments (the teacher's task hub) and the Demonstrate group.
 // Each line must trace to the module's code or a real capture: Investigations, Signal & Noise, Free Explore, Coding
-// and Prompt Engineering match the real screens in ProductStory (/platform); Journaling to JournalInsightAgent and
+// and Prompt Engineering match the real screens captured for those modules (ProductStory); Journaling to JournalInsightAgent and
 // the Strengths Radar / next step in JournalingV3.tsx; My Goals to GoalCoachingAgent (SMART check, refinements,
 // check-ins); Workflow Builder to its Canvas mode (AgentWorkbench.tsx, WorkflowEvaluationPanel.tsx). Don't describe
 // Orchestration mode, Orcha building flows, or per-student workflow scores for teachers: as of 2026-12-09 those are
 // placeholders or unmounted.
-// Each module's film plays in a dialog from a button on the module's name line, so the films add no length.
+// Each module is a card with its film's poster, in one row that scrolls sideways, so all eight films show without
+// making the page longer. The card plays the film in a dialog. The card shows what the student does; what Sprig does
+// (`sprig`) is what the film shows, kept here so the two stay in step.
 type Module = { name: string; does: string; sprig: string; film: ModuleFilm };
-type Group = { title: string; blurb: string; modules: Module[] };
+type Group = { title: string; short: string; blurb: string; modules: Module[] };
 
 const groups: Group[] = [
   {
     title: 'Sharpened for a changing world',
+    short: 'Changing world',
     blurb: 'New skills for working alongside AI',
     modules: [
       {
@@ -50,6 +52,7 @@ const groups: Group[] = [
   },
   {
     title: 'Durable',
+    short: 'Durable',
     blurb: 'What matters whatever technology comes next',
     modules: [
       {
@@ -86,6 +89,47 @@ const groups: Group[] = [
   },
 ];
 
+const cards = groups.flatMap((g) => g.modules.map((m) => ({ ...m, kind: g.short })));
+
+const FilmRow = () => {
+  const row = useRef<HTMLUListElement>(null);
+  const scroll = (dir: 1 | -1) => {
+    const el = row.current;
+    if (el) el.scrollBy({ left: dir * el.clientWidth * 0.8, behavior: 'smooth' });
+  };
+  const arrow =
+    'hidden sm:flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-700 shadow-sm hover:border-mentra-blue/40 hover:text-mentra-blue focus:outline-none focus-visible:ring-2 focus-visible:ring-mentra-blue';
+  return (
+    <div className="space-y-4">
+      <div className="flex items-center justify-between gap-4">
+        <p className="text-sm text-gray-600">
+          Each module in two minutes: <span className="font-medium text-gray-900">{groups[0].title.toLowerCase()}</span>,
+          then <span className="font-medium text-gray-900">{groups[1].title.toLowerCase()}</span>.
+        </p>
+        <div className="flex shrink-0 gap-2">
+          <button type="button" className={arrow} onClick={() => scroll(-1)} aria-label="Previous films">
+            <ChevronLeft className="h-5 w-5" aria-hidden="true" />
+          </button>
+          <button type="button" className={arrow} onClick={() => scroll(1)} aria-label="More films">
+            <ChevronRight className="h-5 w-5" aria-hidden="true" />
+          </button>
+        </div>
+      </div>
+      <ul
+        ref={row}
+        aria-label="Module films"
+        className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-4 px-4 pb-3 [scrollbar-width:thin]"
+      >
+        {cards.map((m) => (
+          <li key={m.name} className="w-[78%] shrink-0 snap-start sm:w-[20rem]">
+            <FilmCard film={m.film} eyebrow={m.kind} name={m.name} line={m.does} />
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+};
+
 const ModulesSection = () => (
   <section id="modules" className="py-16 sm:py-20 bg-white scroll-mt-20" aria-labelledby="modules-heading">
     <div className="container mx-auto px-4">
@@ -104,39 +148,8 @@ const ModulesSection = () => (
           </div>
         </AnimateOnScroll>
 
-        <div className="grid gap-6 lg:grid-cols-2">
-          {groups.map((group, gi) => (
-            <AnimateOnScroll key={group.title} delay={gi * 80} className="flex">
-              <div className="flex w-full flex-col rounded-2xl border border-gray-200 bg-gray-50 p-6 sm:p-7">
-                <h3 className="text-xl font-bold text-gray-900">{group.title}</h3>
-                <p className="mt-1 text-sm text-gray-500">{group.blurb}</p>
-                <ul className="mt-5 divide-y divide-gray-200">
-                  {group.modules.map((m) => (
-                    <li key={m.name} className="py-4 first:pt-0 last:pb-0">
-                      <div className="flex items-center justify-between gap-3">
-                        <p className="font-semibold text-gray-900">{m.name}</p>
-                        <FilmDialogButton film={m.film} />
-                      </div>
-                      <p className="mt-1 text-[15px] leading-snug text-gray-700">{m.does}</p>
-                      <p className="mt-1.5 text-[15px] leading-snug text-gray-500">
-                        <span className="font-medium text-mentra-blue">Sprig:</span> {m.sprig}
-                      </p>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </AnimateOnScroll>
-          ))}
-        </div>
-
         <AnimateOnScroll>
-          <Link
-            to="/platform#see-it-in-action"
-            className="inline-flex items-center gap-2 font-semibold text-mentra-blue hover:underline underline-offset-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-mentra-blue rounded"
-          >
-            See real screens from six modules, and a full Workflow Builder run
-            <ArrowRight className="w-4 h-4" aria-hidden="true" />
-          </Link>
+          <FilmRow />
         </AnimateOnScroll>
       </div>
     </div>
