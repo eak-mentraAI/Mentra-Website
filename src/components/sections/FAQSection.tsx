@@ -59,7 +59,7 @@ const faqSections = [
 // questions". Match on the exact question text above.
 const featuredQuestions = [
   'How do we begin using Mentra?',
-  'Is Mentra an AI cheating detector?',
+  'Which grades is Mentra for?',
   'How do you protect student data?',
   'How does Mentra pricing work?',
   "What does Mentra do when it isn't sure?",

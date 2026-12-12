@@ -10,6 +10,7 @@ import SprigOrb from '@/components/ui/SprigOrb';
 import FilmSection from '@/components/sections/FilmSection';
 import ProductStory from '@/components/sections/ProductStory';
 import ConversationStory from '@/components/sections/ConversationStory';
+import WorkflowBuilderSection from '@/components/sections/WorkflowBuilderSection';
 import { films } from '@/data/films';
 import { usePageTitle } from '@/lib/usePageTitle';
 import {
@@ -587,6 +588,18 @@ const Platform = () => {
 
         {/* SPRIG ACROSS MENTRA: the six product tabs, moved here from the homepage */}
         <ProductStory className="bg-white" />
+
+        {/* ONE MODULE, ONE REAL RUN: the Workflow Builder walkthrough, moved here from the homepage, where its film
+            plays from the module list instead */}
+        <section className="pb-24 bg-white" aria-labelledby="workflow-builder-heading">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto">
+              <AnimateOnScroll>
+                <WorkflowBuilderSection />
+              </AnimateOnScroll>
+            </div>
+          </div>
+        </section>
 
         {/* STANDARDS & INTEGRATIONS */}
         <section className="py-24 bg-gray-50">

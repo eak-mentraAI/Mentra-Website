@@ -24,6 +24,20 @@ const teachersInCharge: Commitment = {
   text: 'Teachers set how much Sprig helps on each assignment, and approve, modify or dismiss each suggestion on their own list. A student may already see a related suggestion of their own, which doesn’t wait for the teacher. An administrator can switch all AI off.',
 };
 
+// The homepage's rows. The page has already said that Sprig hands the thinking back, that teachers set the help
+// and districts can switch AI off, and that Mentra says "not yet"; here it says only what it hasn't: how student
+// data is handled. Both rows restate the FAQ ("How do you protect student data?", "Can parents monitor their
+// child's AI conversations?"); change them together.
+const dataNeverSold: Commitment = {
+  title: 'Student data is never sold or used for ads',
+  text: "Each district's data is kept separate at the database level, and automated checks stop any change that would break those rules before it ships.",
+};
+
+const conversationsStayTheChilds: Commitment = {
+  title: "A child's conversations with Sprig aren't shared with parents",
+  text: "Parents see the shape of their child's work and how it's trending, like how often Sprig is coaching and whether they're becoming more independent. The conversations themselves are the child's learning space; a parent can request an export only for specific reasons, such as a safety concern.",
+};
+
 const notYet: Commitment = {
   title: "We don't pretend to know more than we do",
   text: 'When there isn\'t enough evidence, Mentra says "not yet" instead of inventing a conclusion about a child.',
@@ -36,6 +50,8 @@ interface TrustSectionProps {
    * compact, text-only version with the Sprig illustration, where the page already shows enough product.
    */
   showScreen?: boolean;
+  /** The homepage shows only the data rows, since its earlier sections already make the other points */
+  dataRowsOnly?: boolean;
 }
 
 const CommitmentRows = ({ items }: { items: Commitment[] }) => (
@@ -55,7 +71,7 @@ const CommitmentRows = ({ items }: { items: Commitment[] }) => (
 
 // Same heading-left, rows-right layout as How it works and the pilot section. Used on the homepage and the
 // audience pages.
-const TrustSection = ({ className = 'bg-gray-50', showScreen = true }: TrustSectionProps) => (
+const TrustSection = ({ className = 'bg-gray-50', showScreen = true, dataRowsOnly = false }: TrustSectionProps) => (
   <section id="trust" className={`py-16 sm:py-20 ${className}`} aria-labelledby="trust-heading">
     <div className="container mx-auto px-4">
       <div className="grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16 max-w-6xl mx-auto">
@@ -80,7 +96,13 @@ const TrustSection = ({ className = 'bg-gray-50', showScreen = true }: TrustSect
         </AnimateOnScroll>
 
         <CommitmentRows
-          items={showScreen ? [thinkingFirst, teachersInCharge, notYet] : [thinkingFirst, parentsControl, teachersInCharge, notYet]}
+          items={
+            dataRowsOnly
+              ? [dataNeverSold, conversationsStayTheChilds]
+              : showScreen
+                ? [thinkingFirst, teachersInCharge, notYet]
+                : [thinkingFirst, parentsControl, teachersInCharge, notYet]
+          }
         />
       </div>
 
